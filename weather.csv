@@ -1,12 +1,12 @@
-# checked: Mon Nov 30, 1:58 AM CT
+# checked: Mon Nov 30, 10:04 AM CT
 game_id,game,kickoff,wind_mph,temp_f,precip_mm,fetched_at
-2026_12_CAR_TB,CAR @ TB,"Mon Nov 30, 7:15 PM CT",6.1,66.1,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_JAX_CHI,JAX @ CHI,"Sun Dec 6, 12:00 PM CT",8.0,45.5,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_CIN_CLE,CIN @ CLE,"Sun Dec 6, 12:00 PM CT",7.9,45.2,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_SF_NYG,SF @ NYG,"Sun Dec 6, 12:00 PM CT",3.6,44.8,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_LAC_TB,LAC @ TB,"Sun Dec 6, 12:00 PM CT",3.3,84.0,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_WAS_TEN,WAS @ TEN,"Sun Dec 6, 12:00 PM CT",7.9,66.0,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_MIA_DEN,MIA @ DEN,"Sun Dec 6, 3:05 PM CT",2.6,41.2,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_BUF_NE,BUF @ NE,"Sun Dec 6, 3:25 PM CT",5.9,34.0,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_HOU_PIT,HOU @ PIT,"Sun Dec 6, 7:20 PM CT",5.9,47.9,0.0,"Mon Nov 30, 1:58 AM CT"
-2026_13_DAL_SEA,DAL @ SEA,"Mon Dec 7, 7:15 PM CT",5.3,45.3,0.9,"Mon Nov 30, 1:58 AM CT"
+2026_12_CAR_TB,CAR @ TB,"Mon Nov 30, 7:15 PM CT",4.2,68.2,0.4,"Mon Nov 30, 10:04 AM CT"
+2026_13_JAX_CHI,JAX @ CHI,"Sun Dec 6, 12:00 PM CT",6.8,44.5,0.2,"Mon Nov 30, 10:04 AM CT"
+2026_13_CIN_CLE,CIN @ CLE,"Sun Dec 6, 12:00 PM CT",4.8,46.7,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_SF_NYG,SF @ NYG,"Sun Dec 6, 12:00 PM CT",3.3,48.0,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_LAC_TB,LAC @ TB,"Sun Dec 6, 12:00 PM CT",5.8,84.7,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_WAS_TEN,WAS @ TEN,"Sun Dec 6, 12:00 PM CT",6.6,65.5,0.4,"Mon Nov 30, 10:04 AM CT"
+2026_13_MIA_DEN,MIA @ DEN,"Sun Dec 6, 3:05 PM CT",3.5,40.4,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_BUF_NE,BUF @ NE,"Sun Dec 6, 3:25 PM CT",6.9,37.2,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_HOU_PIT,HOU @ PIT,"Sun Dec 6, 7:20 PM CT",3.5,47.9,0.0,"Mon Nov 30, 10:04 AM CT"
+2026_13_DAL_SEA,DAL @ SEA,"Mon Dec 7, 7:15 PM CT",2.6,42.5,0.0,"Mon Nov 30, 10:04 AM CT"
