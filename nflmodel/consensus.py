@@ -76,7 +76,7 @@ def table(books: pd.DataFrame | None) -> dict:
 
 def p_over_at(stat: str, mean: float, line: float) -> float:
     from . import props as P
-    return float(P._probs(P._dist(stat, mean), line)[0]) / max(1e-9, 1 - float(P._probs(P._dist(stat, mean), line)[1]))
+    return float(P._probs(P._dist(stat, mean, line), line)[0]) / max(1e-9, 1 - float(P._probs(P._dist(stat, mean, line), line)[1]))
 
 
 # ------------------------------------------------------------------ test

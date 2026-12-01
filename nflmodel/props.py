@@ -63,12 +63,27 @@ def _script_factor(team: str, team_pts: dict, team_ppg: dict, stat: str | None =
     return 1.0
 
 
-def _dist(stat: str, adj: float) -> dict:
-    """Distribution the page's line checker uses: normal (mean, sd), poisson (lam) or td (p)."""
+def _shape(stat: str, line=None) -> float:
+    """Gamma shape for rushing/receiving yards: the base shape, lower (wider, more skewed) at low lines
+    (config.PROP_GAMMA_LOWLINE, Dec 1, 2026). `line` is the market's main line for the prop (DraftKings')."""
+    k = C.PROP_GAMMA_SHAPE[stat]
+    lo = getattr(C, "PROP_GAMMA_LOWLINE", None)
+    try:
+        x = float(line)
+    except (TypeError, ValueError):
+        return k
+    if not lo or x != x or x >= lo:
+        return k
+    return max(getattr(C, "PROP_GAMMA_FLOOR", 0.8), k * math.sqrt(max(0.0, x) / lo))
+
+
+def _dist(stat: str, adj: float, line=None) -> dict:
+    """Distribution the page's line checker uses: normal (mean, sd), poisson (lam) or td (p).
+    line: the market's main line, which sets the gamma shape for yardage props (see _shape)."""
     if stat == "anytime_td":
         return dict(dist="td", a=adj, b=0.0)
     if stat in C.PROP_GAMMA_SHAPE:
-        return dict(dist="gamma", a=max(0.5, adj), b=C.PROP_GAMMA_SHAPE[stat])
+        return dict(dist="gamma", a=max(0.5, adj), b=_shape(stat, line))
     if stat in C.PROP_CV:
         return dict(dist="normal", a=adj, b=max(1.0, adj * C.PROP_CV[stat]))
     if stat in C.PROP_NB_SIZE:
@@ -151,7 +166,7 @@ def _market_mean(stat: str, line: float, p_over: float | None) -> float:
     """The mean the DraftKings line and prices imply."""
     p = 0.5 if p_over is None else min(0.9, max(0.1, p_over))
     if stat in C.PROP_GAMMA_SHAPE:        # P(X > line) = p with X = mean * Gamma(k, 1/k)
-        k = C.PROP_GAMMA_SHAPE[stat]
+        k = _shape(stat, line)
         return line / max(0.05, float(gamma_d.isf(p, k, scale=1 / k)))
     if stat in C.PROP_CV:
         cv = C.PROP_CV[stat]
@@ -348,7 +363,7 @@ def add_market_moves(props: pd.DataFrame | None, history: str, week_proj: pd.Dat
             return p if side == "Over" else 1 - p
         if pd.isna(oo) or pd.isna(uo) or pd.isna(line):
             return np.nan
-        pr = _probs(_dist(stat, _market_mean(stat, float(line), _no_vig_over(oo, uo))), at)
+        pr = _probs(_dist(stat, _market_mean(stat, float(line), _no_vig_over(oo, uo)), line), at)
         return pr[0] if side == "Over" else pr[2]
 
     for i, r in props[props.best_side.isin(["Over", "Under"]) & props.line.notna()].iterrows():
@@ -495,7 +510,12 @@ def price_auto(players: pd.DataFrame, week_proj: pd.DataFrame, team_ppg: dict,
                 model_p = round(adj, 3)
                 w = _trust(model_weight(p.stat), adj, market_p)
                 adj = w * adj + (1 - w) * market_p
-        d = _dist(p.stat, adj)
+        b_line = None                                       # main market line sets the gamma shape (Dec 1, 2026)
+        if p.stat != "anytime_td":
+            b_ = bk_get(book, p)
+            b_ = b_ if b_ is not None else bk_get(alt, p)
+            b_line = b_.line if b_ is not None and pd.notna(b_.line) else None
+        d = _dist(p.stat, adj, b_line)
         row = dict(game=p.game, team=p.team, opp=p.opp, player=p.player, position=p.position, stat=p.stat,
                    injury=p.injury, script_factor=round(f, 3), adj_projection=round(adj, 3),
                    fair_line=_fair_line(d), dist=d["dist"], a=round(d["a"], 4), b=round(d["b"], 4),
@@ -573,7 +593,8 @@ def price_auto(players: pd.DataFrame, week_proj: pd.DataFrame, team_ppg: dict,
             if sm_ and p.stat != "anytime_td" and dk and pd.notna(dk[0][2].line):
                 r_dk = dk[0][2]
                 dk_mean = _market_mean(p.stat, float(r_dk.line), _no_vig_over(r_dk.over_odds, r_dk.under_odds))
-                sp, dp = _probs(_dist(p.stat, float(np.mean(sm_))), line), _probs(_dist(p.stat, dk_mean), line)
+                sp, dp = (_probs(_dist(p.stat, float(np.mean(sm_)), r_dk.line), line),
+                          _probs(_dist(p.stat, dk_mean, r_dk.line), line))
                 s_side, d_side = (sp[0], dp[0]) if best == "Over" else (sp[2], dp[2])
                 row.update(sharp_side_p=round(s_side, 3), dk_side_p=round(d_side, 3))
                 if SHARP_PROP_FILTER and s_side > d_side:

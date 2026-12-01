@@ -75,7 +75,7 @@ def _prop_close_probs(row, pr):
     if pd.isna(pr.line):
         return None
     mean = P._market_mean(row.stat, float(pr.line), P._no_vig_over(pr.over_odds, pr.under_odds))
-    over = P._probs(P._dist(row.stat, mean), float(row.line))
+    over = P._probs(P._dist(row.stat, mean, float(pr.line)), float(row.line))
     return over if row.side == "Over" else (over[2], over[1], over[0])
 
 

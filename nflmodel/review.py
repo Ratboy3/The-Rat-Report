@@ -156,7 +156,7 @@ def run(season: int, week: int, games: pd.DataFrame, props_csv: str, history="pr
         nv = P._no_vig_over(r.over_odds, r.under_odds)
         mm = P._market_mean(r.stat, r.line, nv)
         w = P._trust(P.model_weight(r.stat), r.model, mm)
-        d = P._dist(r.stat, w * r.model + (1 - w) * mm)
+        d = P._dist(r.stat, w * r.model + (1 - w) * mm, r.line)
         o = P._probs(d, r.line)
         eo, eu = ev(o, r.over_odds), ev((o[2], o[1], o[0]), r.under_odds)
         side, e = ("Over", eo) if eo >= eu else ("Under", eu)
@@ -403,7 +403,7 @@ def _market_move(log: pd.DataFrame, season: int, out: dict, history: str = "prop
             return q if side == "Over" else 1 - q
         if pd.isna(oo) or pd.isna(uo):
             return np.nan
-        pr = P._probs(P._dist(stat, P._market_mean(stat, float(line), P._no_vig_over(oo, uo))), at)
+        pr = P._probs(P._dist(stat, P._market_mean(stat, float(line), P._no_vig_over(oo, uo)), line), at)
         return pr[0] if side == "Over" else pr[2]
 
     rows = []

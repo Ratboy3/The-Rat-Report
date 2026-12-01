@@ -80,6 +80,17 @@ PROP_CV = {"pass_yds": 0.33, "rush_yds": 0.78, "rec_yds": 0.79}   # sd / mean of
 # 2025 player-games: rushing k=2.5 also wins on 2026 (log loss 0.6556 vs 0.6667 normal); receiving k=2.0 wins on 2025
 # (0.661 vs 0.673), ties on 2026, and wins on Week 7's real DraftKings lines (0.689 vs 0.694). Passing yards stay normal.
 PROP_GAMMA_SHAPE = {"rush_yds": 2.5, "rec_yds": 2.0}
+# Low lines get a wider, more right-skewed curve (Dec 1, 2026, Week 12 review). Shape = base x sqrt(line / 60) below a
+# 60-yard line, floor 0.8 (receiving 2.0 -> 1.0 at a 15.5 line; rushing 2.5 -> 1.25). Low-volume players are often held
+# to 0-5 yards, which the flat shape underrated, so we picked the Over on 70-79% of sub-20 receiving lines while they hit
+# 49-54%. Live log, receiving Overs at lines of 30 or less: bets 40-42 (-6.5u), leans 117-121 (-17.2u). Real DraftKings
+# closing lines with replayed projections (last pre-kickoff line), log loss before -> after:
+#   receiving 2025 (2,216) 0.6913 -> 0.6906, 2026 wk1-7 (894) 0.6934 -> 0.6928, live wk8-12 (663) 0.6932 -> 0.6915
+#   rushing   2025 (1,086) 0.6922 -> 0.6920, 2026 wk1-7 (436) 0.6904 -> 0.6894, live wk8-12 (309) 0.6947 -> 0.6921
+# Every variant tried (steps at 25/30/40, smooth at 30/45/60) beat the flat shape in all three periods; the form fit
+# best on 2025 (smooth, 60) also beats it on both 2026 periods, and the best 2026 fit also beats it on 2025.
+PROP_GAMMA_LOWLINE = 60.0
+PROP_GAMMA_FLOOR = 0.8
 PROP_NB_SIZE = {"receptions": 7.5}  # receptions vary more than a Poisson count: negative binomial with this size
 PROP_COUNT = {"receptions", "pass_tds", "anytime_td"}
 PROP_SCRIPT_WEIGHT = 0.5       # how much a team's projected points move its players' projections (default)

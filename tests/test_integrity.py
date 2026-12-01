@@ -172,5 +172,10 @@ from nflmodel.betting import _hours_to_kickoff as _h2k
 _gs = pd.Series(dict(gameday="2099-01-01", gametime="13:00"))
 check("hours to kickoff is positive for a future game", _h2k(_gs) > 48)
 
+# 13. Low yardage lines use a wider gamma curve (Dec 1, 2026): shape scales with sqrt(line / 60), floor 0.8
+check("low receiving line gets a lower gamma shape", abs(_P._shape("rec_yds", 15.0) - 1.0) < 1e-9
+      and _P._shape("rec_yds", 75.5) == 2.0 and _P._shape("rush_yds", None) == 2.5 and _P._shape("rush_yds", 2.5) == 0.8)
+check("market mean and curve use the same line", _P._dist("rec_yds", 20.0, 15.0)["b"] == _P._shape("rec_yds", 15.0))
+
 print(f"{len(FAILS)} failed" if FAILS else "all passed")
 sys.exit(1 if FAILS else 0)
