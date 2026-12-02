@@ -142,6 +142,16 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
             if is_(usual_id, usual_name):
                 out[team] = dict(kind="starter", qb=name, text=f"{name} (usual starter)")
                 d = _doubt(inj_w, usual_id, usual_name, team, season, week)
+                if not d and (inj_w is None or not (inj_w.team == team).any()):
+                    # no injury report for this team yet (Mon-Tue): a starter who left his last game early is in doubt
+                    # until the report shows him (Week 12: Herbert, concussion, bet logged Tuesday)
+                    mine = tg[tg.qb_id == usual_id].sort_values(["season", "week"])
+                    lastg = st.iloc[-1] if len(st) else None
+                    if lastg is not None and len(mine) >= 3:
+                        typ = mine.dropbacks.tail(8).median()
+                        got = mine[(mine.season == lastg.season) & (mine.week == lastg.week)].dropbacks.sum()
+                        if typ > 0 and got < 0.4 * typ:
+                            d = f"{usual_name} left his last game early ({int(got)} dropbacks vs his usual {int(typ)}); no injury report yet"
                 if d:
                     out[team]["doubt"] = d
                 continue
