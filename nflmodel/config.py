@@ -94,6 +94,11 @@ PROP_GAMMA_SHAPE = {"rush_yds": 2.5, "rec_yds": 2.0}
 #   rushing   2025 (1,086) 0.6922 -> 0.6920, 2026 wk1-7 (436) 0.6904 -> 0.6894, live wk8-12 (309) 0.6947 -> 0.6921
 # Every variant tried (steps at 25/30/40, smooth at 30/45/60) beat the flat shape in all three periods; the form fit
 # best on 2025 (smooth, 60) also beats it on both 2026 periods, and the best 2026 fit also beats it on 2025.
+# Alt-line ladder retest (Dec 2, 2026): with this low-line curve, pricing FanDuel's off-DraftKings lines from DK's main
+# line is as good as DK's own alternate-line ladder (live wk9-11, same-pull lines, 457 FD lines: log loss curve 0.6925
+# vs ladder 0.6930 vs half-and-half 0.6928; rec 0.6962 / 0.6968, rush 0.6834 / 0.6834, pass yds 0.6918 / 0.6919,
+# receptions 0.6982 / 0.7008). Round 22's ladder edge (0.7047 -> 0.6975) came from the old flat curve. No ladder pricing,
+# and no extra ladder pulls.
 PROP_GAMMA_LOWLINE = 60.0
 PROP_GAMMA_FLOOR = 0.8
 PROP_NB_SIZE = {"receptions": 7.5}  # receptions vary more than a Poisson count: negative binomial with this size
