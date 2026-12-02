@@ -250,6 +250,8 @@ def hold_doubt(g, opts: list, st: dict) -> list:
     """Spread and moneyline bets in a game whose expected starting QB (either team) is in doubt are leans until he's
     cleared (Dec 2, 2026). Totals are leans anyway."""
     why = [st[t]["doubt"] for t in (g.away_team, g.home_team) if st.get(t, {}).get("doubt")]
+    # a backup is listed but nothing official shows the usual starter out ("QB to confirm"): also in doubt
+    why += [st[t]["text"] for t in (g.away_team, g.home_team) if st.get(t, {}).get("kind") == "unclear"]
     if not why:
         return opts
     for o in opts:
