@@ -14,8 +14,17 @@ players sum to at most 97%. Tested on 2025 wk5-18 / 2026 wk3-10 replays (326 gam
 0.21836 -> 0.21787 / 0.19944 -> 0.19916; a position tilt from history (RB x1.05, WR x0.96) helped 2025, hurt 2026:
 off. Using anytime-TD chances instead of shares was worse in both (0.2197 / 0.2016).
 
-Not tested against past first-TD prices yet (needs the 2025 historical odds pull), so everything here is a LEAN:
-shown and tracked, never a Best bet (FIRST_TD_BETS = False).
+Backtest on closing first-TD prices (Dec 2, 2026; data/hist_first_td.csv, DK + FD ~5 min before kickoff, best of the
+two, 2025 full season + 2026 wk1-10, 3,920 priced player-games): the model is calibrated (top picks won 52 vs 55.5
+expected in 2025, 27 vs 26.6 in 2026) but less accurate than the books (log loss 0.2184 vs DK no-vig 0.2147 in 2025;
+0.2026 vs 0.1983 in 2026), and nothing beats the 20-40% margin:
+  ★ top pick per team        2025 -20.2% (443)   2026 -12.0% (204)
+    ... at +600 or shorter   2025 -13.7% (216)   2026  -1.8% (109)
+  ✓ value at +1500 or less   2025 -31.8% (244)   2026 -34.3% (127)
+  values longer than +1500   2025 -56.4% (422)   2026 -66.7% (180)
+  every player               2025 -26.0%         2026 -34.9%
+The live +29u on top picks (Weeks 11-12) is luck on 56 picks. So everything here stays a LEAN: shown and tracked,
+never a Best bet (FIRST_TD_BETS = False).
 """
 from __future__ import annotations
 
