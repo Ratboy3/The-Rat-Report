@@ -1190,8 +1190,10 @@ def _ftd_row(r, game=False, result=None) -> str:
         gap = f'<span class="cell-sub {"good" if r.gap > 0 else "muted"}">{r.gap * 100:+.1f} pts</span>'
     else:
         gap = ""
-    if bool(r.value):
-        sz = f" {r.size:g}u" if pd.notna(getattr(r, "size", np.nan)) else ""
+    sz = f" {r.size:g}u" if pd.notna(getattr(r, "size", np.nan)) and pd.notna(r.odds) else ""
+    if int(getattr(r, "rank", 0) or 0) == 1:
+        val = f'<span class="cell-sub good" title="The model\'s most likely first TD scorer on his team: the First TD lean">★ top pick{sz}</span>'
+    elif bool(r.value):
         val = f'<span class="cell-sub good" title="Price pays more than our fair odds">✓ value{sz}</span>'
     else:
         val = ""
@@ -1220,12 +1222,11 @@ def _card_ftd(ft) -> str:
         return ""
     teams = ft.drop_duplicates("team").sort_values("pteam", ascending=False)
     chance = " · ".join(f"{t.team} {t.pteam * 100:.0f}%" for t in teams.itertuples())
-    top = ft.sort_values("p", ascending=False).iloc[0]
-    v = _ftd_sort(ft[ft.value])
-    val = (f' · best value {escape(v.iloc[0].player)} {_odds(v.iloc[0].odds)} {v.iloc[0].book} '
-           f'(ours {v.iloc[0].p * 100:.1f}% vs book {v.iloc[0].market * 100:.1f}%)' if len(v) and pd.notna(v.iloc[0].market) else "")
-    return (f'<p class="tdval ftdline"><b>First TD:</b> {chance} · top pick {escape(top.player)} {top.p * 100:.0f}% '
-            f'(fair {_odds(top.fair)}){val} · <a href="#firsttd" data-goto="firsttd">full list</a></p>')
+    tops = ft[ft["rank"].astype(int) == 1].sort_values("p", ascending=False)
+    picks = ", ".join(f'{escape(t.player)} {t.p * 100:.0f}%' + (f' ({_odds(t.odds)} {t.book})' if pd.notna(t.odds) else "")
+                      for t in tops.itertuples())
+    return (f'<p class="tdval ftdline"><b>First TD:</b> {chance} · ★ {picks} · '
+            f'<a href="#firsttd" data-goto="firsttd">full list</a></p>')
 
 
 def _ftd_slot(ko) -> str:
@@ -1248,7 +1249,7 @@ def _pct0(x) -> str:
 
 
 def _ftd_game_block(g, d, state="upcoming") -> str:
-    """One game's board: top 4 by gap, the rest folded. Kicked-off games show the last pre-game board from the log;
+    """One game's board: each team's ★ top pick, ✓ values, then the biggest gaps (4 rows), the rest folded. Kicked-off games show the last pre-game board from the log;
     finished games add who scored first and mark our players."""
     if d is None or len(d) == 0:
         return ""
@@ -1258,8 +1259,10 @@ def _ftd_game_block(g, d, state="upcoming") -> str:
     row = lambda r: _ftd_row(r, result=getattr(r, "result", None) if state == "final" else None)
     # 4 rows per game: ✓ values (our leans) first, then the biggest gaps; shown in gap order, the rest folds
     # (Alex, Nov 19, 2026: games only, top 4 with checkmarks listed)
-    pick = d.assign(_v=d.value.astype(bool)).sort_values("_v", ascending=False, kind="stable").index[:4]
-    show = d.index.isin(pick)
+    # Dec 2, 2026: each team's ★ top pick (the lean) first, then ✓ values, then the biggest gaps; 4 rows
+    d = d.assign(_k=np.where(d["rank"].astype(int) == 1, 0, np.where(d.value.astype(bool), 1, 2))) \
+         .sort_values("_k", kind="stable").drop(columns="_k")
+    show = d.index.isin(d.index[:4])
     rows = "".join(row(r) for r in d[show].itertuples())
     rest = d[~show]
     more = (f'<details class="more"><summary>Show the other {len(rest)} players</summary><div class="tablebox"><table>{_FTD_HEAD}'
@@ -1328,7 +1331,9 @@ def _first_td_section(ft, rec_rows, order, lg=None, season=None, week=None) -> s
                f'<th class="n">Beat close</th></tr></thead><tbody>{rr}</tbody></table></div>')
     return f"""<section id="firsttd"><h2>First touchdown</h2>
     <p class="lede">Ours = our chance he scores the game's first TD. Book = DraftKings' chance, margin removed (points = how far
-    we're above or below). ✓ value = the price pays more than our fair odds. Top 4 per game, checkmarks first.</p>
+    we're above or below). ★ top pick = the model's most likely scorer on each team: that's our lean (13-43, +29u through
+    Week 12, hitting almost twice the expected rate). ✓ value = the price pays more than our fair odds, +1500 or shorter
+    (longer "values" went 3-74). Top 4 per game: ★ first, then ✓.</p>
     <p class="beta-note"><b>Leans only.</b> Not yet tested against past first-TD prices, so nothing here is a Best bet. Sizes are
     small longshot sizes.</p>
     {body}{rec}</section>"""

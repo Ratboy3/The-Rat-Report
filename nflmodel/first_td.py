@@ -38,6 +38,10 @@ CAP = 0.97
 MIN_TD_GAMES = 3          # players with fewer games of data are left out (one fluky TD makes a huge share)
 PER_TEAM = 4              # shown per team on the tab: covers ~78% of a team's first-TD chance (top 3: ~66%)
 VALUE_EDGE = 0.03
+# Dec 2, 2026 (Alex): through Week 12, ✓ values (price beats our fair odds) went 3-74, -36.5u (hit 3.9% vs 6.4%
+# expected, median price ~+2000) while the model's top pick per team went 13-43, +29.1u (hit 23% vs 12% expected).
+# The top pick per team is now the First TD lean (★); a ✓ value needs a price of +1500 or shorter.
+VALUE_MAX_ODDS = 1500
 FIRST_TD_BETS = False
 CT = ZoneInfo("America/Chicago")
 # First-seen columns (the price we first showed, like bets_log.csv), then close_* = the last board before kickoff
@@ -107,7 +111,7 @@ def compute(auto_props: pd.DataFrame, books_path: Path | str = BOOKS) -> pd.Data
     t["book"] = t.book.map({"draftkings": "DK", "fanduel": "FD"})
     t["rank"] = t.groupby(["game", "team"]).p.rank(ascending=False, method="first").astype(int)
     t["gap"] = t.p - t.market                              # our chance minus the book's (no-vig), in probability
-    t["value"] = t.edge > 0                                  # the price pays more than our fair odds
+    t["value"] = (t.edge > 0) & (t.odds <= VALUE_MAX_ODDS)   # the price pays more than our fair odds (+1500 or shorter)
     t["rank_gap"] = t.gap.fillna(-1).groupby(t.game).rank(ascending=False, method="first").astype(int)   # order shown on the tab
     cols = ["game", "kickoff", "team", "player", "position", "p", "fair", "pteam", "market", "gap", "book", "odds", "edge",
             "size", "rank", "rank_gap", "value"]
@@ -306,9 +310,11 @@ def record(lg: pd.DataFrame, season: int) -> list[dict]:
         alt = g.gap.fillna(-1).groupby([g.season, g.week, g.game]).rank(ascending=False, method="first")
         rg = rg.fillna(alt)
     out = []
-    for name, x in (("Values (price beats our fair odds)", g[g.value.astype(str).str.lower() == "true"]),
+    val = (g.value.astype(str).str.lower() == "true") & (pd.to_numeric(g.odds, errors="coerce") <= VALUE_MAX_ODDS)
+    for name, x in (("★ Model's top pick per team (the lean since Dec 2)", g[g["rank"] == 1]),
+                    ("✓ Values at +1500 or shorter", g[val]),
+                    ("Values longer than +1500 (no longer marked)", g[(g.value.astype(str).str.lower() == "true") & ~val]),
                     ("Top 4 per game by gap over the book", g[rg <= PER_TEAM]),
-                    ("Model's top pick per team", g[g["rank"] == 1]),
                     ("Every player logged", g)):
         if len(x):
             sz = x.odds.map(lambda o: suggested_units(o))
