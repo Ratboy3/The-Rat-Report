@@ -270,6 +270,13 @@ LINE_SHOP_MIN_DK_EV = 0.015
 # right. Such bets are leans. Not applied to TDs (one-sided prices) or when neither book has the prop.
 SHARP_PROP_BOOKS = ("pinnacle", "betonlineag")
 SHARP_PROP_FILTER = True
+# Pinnacle as the props market anchor (tested Dec 2, 2026, OFF). Replayed projections priced off Pinnacle's no-vig
+# line instead of DraftKings' (and a 50/50 mix). At CLOSING prices it looked better: log loss 2025 0.68776 -> 0.68744,
+# live wk8-12 0.68876 -> 0.68763 (2026 wk1-7 0.68584 -> 0.68614), and 3-15% rec/rush/pass-TD bets +1.8% (646) /
+# +11.5% (277) / +7.5% (114) vs DK anchor -0.6% / -10.7% / -1.1%. But we bet 2+ days before kickoff, and at those
+# prices (live wk8-11, latest pull 48+ h out, Pinnacle listed ~87% of props) the Pinnacle anchor lost -9.4u on 99 bets
+# (-9.5%, 1 of 4 weeks up) vs DK anchor +0.0u on 23 and 50/50 +0.8u on 41. Pinnacle's prop lines only get sharp near
+# kickoff; DraftKings stays the anchor.
 SNAP_DROP_LEAN = True     # Overs on players whose last-game snap share fell below half their usual are leans
 BET_BOOK_SOURCES = tuple(BET_BOOKS.values())
 
