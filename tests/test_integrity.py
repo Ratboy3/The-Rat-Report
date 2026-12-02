@@ -190,5 +190,8 @@ _o = _qb.hold_doubt(_G(), [dict(market="spread", bet=True), dict(market="moneyli
 check("game bets held while a starting QB is in doubt", not any(o["bet"] for o in _o))
 check("the report applies the QB hold", "qb.hold_doubt(g, opts, qb_status)" in open(Path(__file__).resolve().parent.parent / "run.py").read())
 
+# 16. same-line FanDuel price bets need an edge at DraftKings too (Dec 2, 2026)
+check("same-line FanDuel price bets need a DraftKings edge", "dk_side < FD_SAME_LINE_MIN_DK_EV" in open(Path(__file__).resolve().parent.parent / "nflmodel" / "props.py").read())
+
 print(f"{len(FAILS)} failed" if FAILS else "all passed")
 sys.exit(1 if FAILS else 0)

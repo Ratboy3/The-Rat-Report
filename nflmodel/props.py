@@ -263,6 +263,12 @@ LEAN_ONLY_STATS = {"pass_yds", "receptions"}
 # +3.0% (167) -> with the rule -1.6% (72) / +10.7% (50); thresholds 0, 1.5% and 3% all better in both seasons.
 # Live Week 8: line-shop prop bets went 32-36 (-7.3u) and FanDuel's line moved further from DraftKings' 42% of the time.
 LINE_SHOP_MIN_DK_EV = 0.015
+# Same line, better FanDuel price (Dec 2, 2026): the bet also needs LINE_SHOP_MIN_DK_EV at DraftKings' own price.
+# Live log (Weeks 7-12): such bets 41-57, -12.9u, CLV +0.9%. Replayed projections at closing prices, rec/rush/pass-TD
+# bets at 3-15%: 2025 -3.1% (47), 2026 wk1-7 -33% (10), live wk8-12 -20% (6); at 2+ days out (live) -46% (4). Requiring
+# 1.5% at DraftKings keeps 11 (2025, +3.2%) and none in 2026. (Round 25's version of this test, before the Dec 1
+# low-line curve, was mixed: worse in 2 of 3 periods.) The edge was only FanDuel's price, not a view.
+FD_SAME_LINE_MIN_DK_EV = 0.015
 # Sharp-book check on props (Nov 3, 2026). Pinnacle + BetOnline consensus at our line vs DraftKings' own no-vig chance,
 # real closing lines 2025 wk5-18 / 2026 wk3-8, current model: bets where those books liked our side MORE than DraftKings
 # lost (-5.9% ROI on 235 / -9.7% on 97); where they liked it less, won (+5.2% on 313 / +12.6% on 150). DraftKings has
@@ -593,6 +599,14 @@ def price_auto(players: pd.DataFrame, week_proj: pd.DataFrame, team_ppg: dict,
                                else -1.0)
                     row.update(dk_ev=round(dk_side, 4))
                     if dk_side < LINE_SHOP_MIN_DK_EV:
+                        row.update(flag=False)
+                elif pd.notna(r_dk.line):       # same line, FanDuel's price is better: needs an edge at DraftKings too
+                    o_dk = _probs(d, float(r_dk.line))
+                    dk_side = (ev(o_dk, r_dk.over_odds) if best == "Over" and pd.notna(r_dk.over_odds) else
+                               ev((o_dk[2], o_dk[1], o_dk[0]), r_dk.under_odds) if best == "Under" and pd.notna(r_dk.under_odds)
+                               else -1.0)
+                    row.update(dk_ev=round(dk_side, 4))
+                    if dk_side < FD_SAME_LINE_MIN_DK_EV:
                         row.update(flag=False)
             # DraftKings is the sharper book on props: when Pinnacle/BetOnline like our side MORE than DraftKings does,
             # DraftKings has usually been right, so the bet is a lean (SHARP_PROP_FILTER, Nov 3, 2026)
