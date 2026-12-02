@@ -128,30 +128,26 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
         for side in ("home", "away"):
             team, name = getattr(g, f"{side}_team"), getattr(g, f"{side}_qb_name")
             tg = qbg[(qbg.posteam == team) & ((qbg.season < season) | ((qbg.season == season) & (qbg.week < week)))]
-            if tg.empty or not isinstance(name, str):
+            if tg.empty:
                 continue
             st = tg.sort_values("dropbacks").groupby(["season", "week"]).tail(1).sort_values(["season", "week"])
             last6 = st.tail(6)
             c6 = last6.qb_id.value_counts()
             usual_id = last6[last6.qb_id.isin(c6[c6 == c6.max()].index)].qb_id.iloc[-1]
             usual_name = last6[last6.qb_id == usual_id].qb_name.iloc[-1]
+            if not isinstance(name, str):
+                # no starter listed yet (early week): still check whether the usual starter is in doubt (Dec 2, 2026)
+                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team)
+                if d:
+                    out[team] = dict(kind="unlisted", qb=None, other=usual_name, doubt=d, text=f"starter not listed yet; {d}")
+                continue
             this = st[st.season == season]
             opener_id = this.qb_id.iloc[0] if len(this) else None
             new_id = ids.get(name)
             is_ = lambda qid, nm: (new_id == qid) if new_id else (name.split()[-1] == str(nm).split()[-1])
             if is_(usual_id, usual_name):
                 out[team] = dict(kind="starter", qb=name, text=f"{name} (usual starter)")
-                d = _doubt(inj_w, usual_id, usual_name, team, season, week)
-                if not d and (inj_w is None or not (inj_w.team == team).any()):
-                    # no injury report for this team yet (Mon-Tue): a starter who left his last game early is in doubt
-                    # until the report shows him (Week 12: Herbert, concussion, bet logged Tuesday)
-                    mine = tg[tg.qb_id == usual_id].sort_values(["season", "week"])
-                    lastg = st.iloc[-1] if len(st) else None
-                    if lastg is not None and len(mine) >= 3:
-                        typ = mine.dropbacks.tail(8).median()
-                        got = mine[(mine.season == lastg.season) & (mine.week == lastg.week)].dropbacks.sum()
-                        if typ > 0 and got < 0.4 * typ:
-                            d = f"{usual_name} left his last game early ({int(got)} dropbacks vs his usual {int(typ)}); no injury report yet"
+                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team)
                 if d:
                     out[team]["doubt"] = d
                 continue
@@ -228,6 +224,25 @@ def _doubt(inj_w, qid, qname, team, season, week) -> str | None:
                 return f"{qname}: {hit.reason.iloc[0]}"
     except Exception:
         pass
+    return None
+
+
+def _left_early(tg, st, usual_id, usual_name, inj_w, team) -> str | None:
+    """No injury report for this team yet (Mon-Wed): a usual starter who played under 40% of his usual dropbacks in the
+    team's last game (left hurt, or didn't play) is in doubt until the report shows him. 2023-26: 27 such cases, the
+    starter missed the next game in 67% (Week 12, 2026: Herbert, concussion, LAC bet logged Tuesday)."""
+    if inj_w is not None and len(inj_w) and (inj_w.team == team).any():
+        return None
+    mine = tg[tg.qb_id == usual_id].sort_values(["season", "week"])
+    if not len(st) or len(mine) < 3:
+        return None
+    lastg = st.iloc[-1]
+    prior = mine[(mine.season < lastg.season) | ((mine.season == lastg.season) & (mine.week < lastg.week))]
+    typ = prior.dropbacks.tail(8).median() if len(prior) else 0
+    got = mine[(mine.season == lastg.season) & (mine.week == lastg.week)].dropbacks.sum()
+    if typ > 0 and got < 0.4 * typ:
+        return (f"{usual_name} " + ("didn't play" if got == 0 else f"left early ({int(got)} dropbacks vs his usual {int(typ)})")
+                + " last game; no injury report yet")
     return None
 
 
