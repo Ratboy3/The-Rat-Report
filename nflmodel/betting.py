@@ -157,6 +157,11 @@ def shop(g: pd.Series, opts: list[dict], sm, alt: dict, name: str = "FanDuel") -
                 and o.get("dk_ev", o["ev"]) < C.MIN_EV):
             o["bet"] = False
             o["held"] = "longshot ML: no edge at DraftKings' price"
+    for o in opts:   # +300 moneylines: leans only (config.LONGSHOT_ML_LEAN_ONLY, Dec 2, 2026)
+        if (o["market"] == "moneyline" and o.get("bet") and float(o["odds"]) >= C.LONGSHOT_ML_ODDS
+                and getattr(C, "LONGSHOT_ML_LEAN_ONLY", False)):
+            o["bet"] = False
+            o["held"] = f"moneylines at +{C.LONGSHOT_ML_ODDS} or longer are leans only (2-22 this season)"
     for o in opts:   # price-only longshot moneylines are leans (config.LONGSHOT_ML_PRICE_ONLY_LEAN, Nov 4, 2026)
         if (o["market"] == "moneyline" and o.get("bet") and float(o["odds"]) >= C.LONGSHOT_ML_ODDS
                 and getattr(C, "LONGSHOT_ML_PRICE_ONLY_LEAN", False)

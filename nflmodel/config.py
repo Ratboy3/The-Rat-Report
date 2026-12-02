@@ -48,6 +48,11 @@ LONGSHOT_ML_ODDS = 300
 # on 29) while real-view +300s lost (-21% / -19%). Alex agreed to follow the evidence: such bets stay bets, small size,
 # labelled "Price bet" on the page, tracked in the weekly review; cut on evidence if they keep losing over 25+ bets.
 LONGSHOT_ML_PRICE_ONLY_LEAN = False
+# +300 moneylines are leans only (Dec 2, 2026, Alex): bets + leans 2-22 (-14.7u) through Week 12 vs 4.7 wins expected;
+# bets 1-8. Live, underdogs won 23.6% since Week 8 vs ~31.5% priced by DraftKings and our model alike, so there's no
+# edge to lean on this season even though 2012-26 history says big dogs paid. Tracked as leans (weekly review "+300
+# watch"); bring back if the leans start beating their prices.
+LONGSHOT_ML_LEAN_ONLY = True
 LONGSHOT_ML_MIN_GAP = 0.5
 # Moneyline favorites are leans only (Nov 3, 2026, after Week 9's DEN -142, which only matched the 2.5-pt spread).
 # Walk-forward 2012-26, favorite ML bets at 3%+: 2012-19 -0.6% (239), 2020-26 -3.9% (131); -150 to -200 -10.6% (57).

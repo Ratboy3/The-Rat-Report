@@ -150,7 +150,8 @@ def run_backtest(games: pd.DataFrame, wf: pd.DataFrame, start: int) -> tuple[pd.
         for _, g in proj.iterrows():
             for o in game_options(g, sm):
                 records.append(dict(season=season, market=o["market"], ev=o["ev"], pnl=grade(o, g),
-                                    win_prob=o["win_prob"], side=o["side"]))
+                                    win_prob=o["win_prob"], side=o["side"], week=g.get("week"), game_id=g.get("game_id"),
+                                    home_team=g.get("home_team"), away_team=g.get("away_team"), odds=o.get("odds")))
         rows.append(dict(
             season=season, games=len(proj), w_spread=round(sm.w_margin, 2), w_total=round(sm.w_total, 2),
             mae_market=round((proj.result - proj.spread_line).abs().mean(), 2),
@@ -299,6 +300,7 @@ def cmd_report(a):
     games_out = []
     for _, g in proj.sort_values(["date", "gametime"]).iterrows():
         opts = pinnacle_check(g, shop(g, game_options(g, sm), sm, _fd_lines(a)), _dk_pin(a)[0], _dk_pin(a)[1])
+        opts = qb.hold_doubt(g, opts, qb_status)            # starting QB in doubt: game bets are leans (Dec 2, 2026)
         ph = sm.ml_probs(g.proj_margin)["home"]
         games_out.append(dict(g=g, opts=opts, home_win=ph[0] + ph[1] / 2))
     cutoff = games[(games.season == season) & (games.week == week)].date.min()

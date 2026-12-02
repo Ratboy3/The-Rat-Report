@@ -177,5 +177,18 @@ check("low receiving line gets a lower gamma shape", abs(_P._shape("rec_yds", 15
       and _P._shape("rec_yds", 75.5) == 2.0 and _P._shape("rush_yds", None) == 2.5 and _P._shape("rush_yds", 2.5) == 0.8)
 check("market mean and curve use the same line", _P._dist("rec_yds", 20.0, 15.0)["b"] == _P._shape("rec_yds", 15.0))
 
+# 14. +300 moneylines are leans only (Dec 2, 2026)
+check("+300 moneylines are leans only", "LONGSHOT_ML_LEAN_ONLY" in _bt and __import__("nflmodel.config", fromlist=["x"]).LONGSHOT_ML_LEAN_ONLY)
+
+# 15. game bets are leans while a starting QB is in doubt (Dec 2, 2026: Herbert concussion, Beck ruled out Friday)
+from nflmodel import qb as _qb
+_inj = pd.DataFrame([dict(gsis_id="h", report_status="Questionable", report_primary_injury="Concussion",
+                          practice_status="Limited", practice_primary_injury="Concussion")])
+check("questionable/concussed starter is a doubt", bool(_qb._doubt(_inj, "h", "Justin Herbert", "LAC", 2099, 1)))
+class _G: away_team, home_team = "NE", "LAC"
+_o = _qb.hold_doubt(_G(), [dict(market="spread", bet=True), dict(market="moneyline", bet=True)], {"LAC": dict(doubt="Herbert questionable")})
+check("game bets held while a starting QB is in doubt", not any(o["bet"] for o in _o))
+check("the report applies the QB hold", "qb.hold_doubt(g, opts, qb_status)" in open(Path(__file__).resolve().parent.parent / "run.py").read())
+
 print(f"{len(FAILS)} failed" if FAILS else "all passed")
 sys.exit(1 if FAILS else 0)

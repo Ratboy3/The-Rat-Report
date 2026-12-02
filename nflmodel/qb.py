@@ -141,6 +141,9 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
             is_ = lambda qid, nm: (new_id == qid) if new_id else (name.split()[-1] == str(nm).split()[-1])
             if is_(usual_id, usual_name):
                 out[team] = dict(kind="starter", qb=name, text=f"{name} (usual starter)")
+                d = _doubt(inj_w, usual_id, usual_name, team, season, week)
+                if d:
+                    out[team]["doubt"] = d
                 continue
             if opener_id is not None and is_(opener_id, this.qb_name.iloc[0]):
                 n_bk = int((last6.qb_id != opener_id).sum())
@@ -180,6 +183,55 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
                 out[team] = dict(kind="unclear", qb=name, other=usual_name,
                                  text=f"{name} is listed, but {usual_name} isn't shown out on the injury report or roster: confirm")
     return out
+
+
+REST = ("rest", "not injury", "personal", "illness")   # DNP for these isn't a doubt about playing
+
+
+def _doubt(inj_w, qid, qname, team, season, week) -> str | None:
+    """Is the expected starter's availability in doubt? (Dec 2, 2026.) Questionable/Doubtful, a concussion on this
+    week's report, or a Did Not Participate practice with no game status yet (not for rest); also a role_holds.csv
+    row for him (the research run adds one for a QB in the concussion protocol before the report posts).
+    Backtest 2012-26 at closing lines: spread/ML bets in games where either team's starter was Questionable/Doubtful
+    or listed with a concussion -7.5u on 129 (-5.8%) vs +34.1u on 1,684 (+2.0%) otherwise; such starters missed the
+    game 49% of the time (13% otherwise). Live Week 12: LAC -1.5 (Herbert), ARI +7.5 / ARI ML (Beck) lost."""
+    if inj_w is not None and len(inj_w):
+        r = inj_w[inj_w.gsis_id == qid]
+        if len(r):
+            r = r.iloc[-1]
+            st, inj, pr = str(r.get("report_status") or ""), str(r.get("report_primary_injury") or ""), str(r.get("practice_status") or "")
+            if st in ("Questionable", "Doubtful"):
+                return f"{qname} {st.lower()}" + (f" ({inj})" if inj and inj != "nan" else "")
+            if "concuss" in (inj + " " + str(r.get("practice_primary_injury") or "")).lower() and st != "Out":
+                return f"{qname} in the concussion protocol"
+            pinj = str(r.get("practice_primary_injury") or "").lower()
+            if (st in ("", "nan") and "Did Not" in pr and not any(x in pinj for x in REST)):
+                return f"{qname} did not practice" + (f" ({pinj})" if pinj and pinj != "nan" else "")
+    try:
+        from pathlib import Path as _P
+        rp = _P(__file__).resolve().parent.parent / "role_holds.csv"
+        if rp.exists():
+            rh = pd.read_csv(rp, comment="#")
+            hit = rh[(rh.season == season) & (rh.week == week) & (rh.team == team)
+                     & (rh.player.astype(str).str.split().str[-1] == str(qname).replace(".", " ").split()[-1])]
+            if len(hit):
+                return f"{qname}: {hit.reason.iloc[0]}"
+    except Exception:
+        pass
+    return None
+
+
+def hold_doubt(g, opts: list, st: dict) -> list:
+    """Spread and moneyline bets in a game whose expected starting QB (either team) is in doubt are leans until he's
+    cleared (Dec 2, 2026). Totals are leans anyway."""
+    why = [st[t]["doubt"] for t in (g.away_team, g.home_team) if st.get(t, {}).get("doubt")]
+    if not why:
+        return opts
+    for o in opts:
+        if o["market"] in ("spread", "moneyline") and o.get("bet"):
+            o["bet"] = False
+            o["held"] = "starting QB in doubt: " + "; ".join(why)
+    return opts
 
 
 def apply_status(df: pd.DataFrame, st: dict) -> pd.DataFrame:
