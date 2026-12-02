@@ -26,6 +26,10 @@ on:
         description: "Early-week game lines (Wednesday 10 AM CT, one snapshot per week)"
         type: boolean
         default: false
+      first_td:
+        description: "Closing first-TD scorer prices, DraftKings + FanDuel (~10 credits per game)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -46,7 +50,7 @@ jobs:
       - name: Historical pull
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-        run: python run.py fetch-history --weeks "${{ inputs.weeks }}" --max-credits "${{ inputs.max_credits }}" ${{ inputs.test && '--test' || '' }} ${{ inputs.props && '--props' || '' }} ${{ inputs.early && '--early' || '' }} --floor "${{ inputs.floor }}"
+        run: python run.py fetch-history --weeks "${{ inputs.weeks }}" --max-credits "${{ inputs.max_credits }}" ${{ inputs.test && '--test' || '' }} ${{ inputs.props && '--props' || '' }} ${{ inputs.early && '--early' || '' }} ${{ inputs.first_td && '--first-td' || '' }} --floor "${{ inputs.floor }}"
       - name: Commit
         run: |
           git config user.name "Rat Report data bot"

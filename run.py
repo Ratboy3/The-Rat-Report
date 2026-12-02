@@ -571,6 +571,7 @@ def main():
     fh.add_argument("--floor", type=int, default=None, help="stop before credits left fall below this (default 8000)")
     fh.add_argument("--props", action="store_true", help="player props instead of game lines (~60 credits per game)")
     fh.add_argument("--early", action="store_true", help="early-week game lines: one Wednesday 10 AM CT snapshot per week")
+    fh.add_argument("--first-td", action="store_true", help="closing first-TD scorer prices, DraftKings + FanDuel (~10 credits per game)")
     sub.add_parser("fetch-weather", help="kickoff forecasts for outdoor games -> weather.csv (free)")
     sub.add_parser("build-extras", help="red-zone usage, team tendencies and this season's 4th-down decisions from play-by-play")
     sub.add_parser("build-routes", help="routes run per player-game (participation + snap-share proxy) -> data/routes.csv")
@@ -602,7 +603,8 @@ def main():
      "fetch-games": lambda a: __import__("nflmodel.odds_api", fromlist=["fetch_games"]).fetch_games(),
      "fetch-first-td": lambda a: __import__("nflmodel.odds_api", fromlist=["fetch_first_td"]).fetch_first_td(a.hours),
      "fetch-plan": lambda a: __import__("nflmodel.odds_api", fromlist=["fetch_plan"]).fetch_plan(),
-     "fetch-history": lambda a: (__import__("nflmodel.historical", fromlist=["run_early"]).run_early(load_games(refresh=True), a.weeks, a.max_credits, a.test, a.floor)
+     "fetch-history": lambda a: (__import__("nflmodel.historical", fromlist=["run_first_td"]).run_first_td(load_games(refresh=True), a.weeks, a.max_credits, a.floor)
+                                 if getattr(a, "first_td", False) else __import__("nflmodel.historical", fromlist=["run_early"]).run_early(load_games(refresh=True), a.weeks, a.max_credits, a.test, a.floor)
                                  if a.early else __import__("nflmodel.historical", fromlist=["run_props"]).run_props(load_games(refresh=True), a.weeks, a.max_credits, a.floor)
                                  if a.props else __import__("nflmodel.historical", fromlist=["run"]).run(load_games(refresh=True), a.weeks, a.max_credits, a.test)),
      "fetch-weather": lambda a: __import__("nflmodel.weather", fromlist=["fetch"]).fetch(),

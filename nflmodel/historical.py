@@ -173,16 +173,32 @@ EVENTS_URL = "https://api.the-odds-api.com/v4/historical/sports/americanfootball
 EVENT_ODDS_URL = "https://api.the-odds-api.com/v4/historical/sports/americanfootball_nfl/events/{eid}/odds"
 
 
-def run_props(games: pd.DataFrame, spec: str, max_credits: int = 6000, floor: int | None = None) -> None:
+FTD_OUT = ROOT / "data" / "hist_first_td.csv"
+FTD_LOG = ROOT / "data" / "hist_first_td_log.csv"
+
+
+def run_first_td(games: pd.DataFrame, spec: str, max_credits: int = 5000, floor: int | None = None) -> None:
+    """Closing first-TD-scorer prices (market player_1st_td) at DraftKings and FanDuel ~5 minutes before each kickoff,
+    for the First TD model backtest (Dec 2, 2026). ~10 credits per game. Resumable via hist_first_td_log.csv."""
+    run_props(games, spec, max_credits, floor, markets={"player_1st_td": "first_td"},
+              books=("draftkings", "fanduel"), out=FTD_OUT, log=FTD_LOG, per_game=10)
+
+
+def run_props(games: pd.DataFrame, spec: str, max_credits: int = 6000, floor: int | None = None,
+              markets: dict | None = None, books=None, out=None, log=None, per_game: int = 60) -> None:
     """Closing player props (the 6 markets the model prices, 10 named books incl. DraftKings, FanDuel, Pinnacle)
     ~5 minutes before each kickoff. Costs ~1 credit per snapshot to list events plus ~60 per game (10 x 6 markets).
     Stops at max_credits or before the month's balance drops under KEEP_FLOOR. Resumable: games already fetched
     (hist_props_log.csv) are skipped."""
     key = O.api_key()
     keep = KEEP_FLOOR if floor is None else floor
+    MK = markets or O.MARKETS
+    BOOKS = books or O.PROP_BOOKS
+    OUT = out or PROPS_OUT
+    LOGF = log or PROPS_LOG
     snaps = snapshots(games, parse_weeks(spec))
-    done = set(pd.read_csv(PROPS_LOG).event_id) if PROPS_LOG.exists() else set()
-    PROPS_LOG.parent.mkdir(parents=True, exist_ok=True)
+    done = set(pd.read_csv(LOGF).event_id) if LOGF.exists() else set()
+    LOGF.parent.mkdir(parents=True, exist_ok=True)
     spent, left = 0, None
     for s in snaps:
         iso = s.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -195,12 +211,12 @@ def run_props(games: pd.DataFrame, spec: str, max_credits: int = 6000, floor: in
                if s < datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) <= s + timedelta(minutes=20)
                and e["id"] not in done]
         for e in evs:
-            if left is not None and (spent + 60 > max_credits or left - 60 < keep):
+            if left is not None and (spent + per_game > max_credits or left - per_game < keep):
                 print(f"Stopping: spent {spent} (cap {max_credits}), {left} left (floor {keep})")
                 print(f"Done: {spent} credits spent")
                 return
             q = requests.get(EVENT_ODDS_URL.format(eid=e["id"]), timeout=60, params={
-                "apiKey": key, "bookmakers": ",".join(O.PROP_BOOKS), "markets": ",".join(O.MARKETS),
+                "apiKey": key, "bookmakers": ",".join(BOOKS), "markets": ",".join(MK),
                 "oddsFormat": "american", "date": iso})
             if q.status_code != 200:
                 print(f"  {e['id']}: HTTP {q.status_code} {q.text[:150].replace(key, '***')}")
@@ -213,7 +229,7 @@ def run_props(games: pd.DataFrame, spec: str, max_credits: int = 6000, floor: in
             rows: dict = {}
             for bm in ev.get("bookmakers", []):
                 for m in bm.get("markets", []):
-                    stat = O.MARKETS.get(m["key"])
+                    stat = MK.get(m["key"])
                     if not stat:
                         continue
                     for o in m.get("outcomes", []):
@@ -222,17 +238,17 @@ def run_props(games: pd.DataFrame, spec: str, max_credits: int = 6000, floor: in
                             continue
                         row = rows.setdefault((bm["key"], player, stat), dict(
                             snapshot=iso, kickoff=e["commence_time"], game=game, player=player, stat=stat, book=bm["key"],
-                            line=0.5 if stat == "anytime_td" else o.get("point"), over_odds=None, under_odds=None))
+                            line=0.5 if stat in ("anytime_td", "first_td") else o.get("point"), over_odds=None, under_odds=None))
                         side = o.get("name", "").lower()
                         if side in ("over", "yes"):
                             row["over_odds"] = o.get("price")
-                            if stat != "anytime_td":
+                            if stat not in ("anytime_td", "first_td"):
                                 row["line"] = o.get("point")
                         elif side in ("under", "no"):
                             row["under_odds"] = o.get("price")
             if rows:
-                pd.DataFrame(list(rows.values())).to_csv(PROPS_OUT, mode="a", header=not PROPS_OUT.exists(), index=False)
+                pd.DataFrame(list(rows.values())).to_csv(OUT, mode="a", header=not OUT.exists(), index=False)
             pd.DataFrame([dict(event_id=e["id"], snapshot=iso, game=game, rows=len(rows), cost=cost, left=left)]).to_csv(
-                PROPS_LOG, mode="a", header=not PROPS_LOG.exists(), index=False)
+                LOGF, mode="a", header=not LOGF.exists(), index=False)
             print(f"  {game} {iso}: {len(rows)} lines, cost {cost}, {left} left", flush=True)
     print(f"Done: {spent} credits spent")
