@@ -137,7 +137,7 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
             usual_name = last6[last6.qb_id == usual_id].qb_name.iloc[-1]
             if not isinstance(name, str):
                 # no starter listed yet (early week): still check whether the usual starter is in doubt (Dec 2, 2026)
-                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team)
+                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team, season, week)
                 if d:
                     out[team] = dict(kind="unlisted", qb=None, other=usual_name, doubt=d, text=f"starter not listed yet; {d}")
                 continue
@@ -147,7 +147,7 @@ def status(df: pd.DataFrame, season: int, week: int) -> dict:
             is_ = lambda qid, nm: (new_id == qid) if new_id else (name.split()[-1] == str(nm).split()[-1])
             if is_(usual_id, usual_name):
                 out[team] = dict(kind="starter", qb=name, text=f"{name} (usual starter)")
-                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team)
+                d = _doubt(inj_w, usual_id, usual_name, team, season, week) or _left_early(tg, st, usual_id, usual_name, inj_w, team, season, week)
                 if d:
                     out[team]["doubt"] = d
                 continue
@@ -227,11 +227,33 @@ def _doubt(inj_w, qid, qname, team, season, week) -> str | None:
     return None
 
 
-def _left_early(tg, st, usual_id, usual_name, inj_w, team) -> str | None:
+def _confirmed(team, season, week, qname) -> bool:
+    """The research run confirmed this QB starts: overrides.csv names him for the team this week with qb_change 0
+    (Dec 6, 2026: Herbert cleared the concussion protocol Saturday, but LAC's injury report never reached the data feed,
+    so the left-early fallback kept holding LAC bets on game day)."""
+    try:
+        o = pd.read_csv(ROOT / "overrides.csv", comment="#", dtype=str)
+        o = o[o.game_id.str.startswith(f"{season}_{week:02d}_")]
+        last = str(qname).replace(".", " ").split()[-1]
+        for side in ("home", "away"):
+            for r in o.itertuples():
+                parts = r.game_id.split("_")
+                t = parts[3] if side == "home" else parts[2]
+                nm, ch = getattr(r, f"{side}_qb_name"), getattr(r, f"{side}_qb_change")
+                if t == team and isinstance(nm, str) and nm.split()[-1] == last and str(ch).strip() in ("0", "0.0"):
+                    return True
+    except Exception:
+        pass
+    return False
+
+
+def _left_early(tg, st, usual_id, usual_name, inj_w, team, season=None, week=None) -> str | None:
     """No injury report for this team yet (Mon-Wed): a usual starter who played under 40% of his usual dropbacks in the
     team's last game (left hurt, or didn't play) is in doubt until the report shows him. 2023-26: 27 such cases, the
     starter missed the next game in 67% (Week 12, 2026: Herbert, concussion, LAC bet logged Tuesday)."""
     if inj_w is not None and len(inj_w) and (inj_w.team == team).any():
+        return None
+    if season is not None and _confirmed(team, season, week, usual_name):
         return None
     mine = tg[tg.qb_id == usual_id].sort_values(["season", "week"])
     if not len(st) or len(mine) < 3:
