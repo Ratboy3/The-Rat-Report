@@ -147,6 +147,14 @@ PROP_MODEL_WEIGHT = 0.25  # yards/receptions/pass TDs: 25% model + 75% the Draft
 # 40% model in both seasons (rec 0.6916 -> 0.6911 / 0.6910 -> 0.6902; rush 0.6915 -> 0.6913 / 0.6919 -> 0.6917).
 # Pass TDs and receptions were mixed between seasons (stay 25%); passing yards were best at 0% (leans only).
 PROP_MODEL_WEIGHT_BY_STAT = {"rec_yds": 0.40, "rush_yds": 0.40}
+# "Under lean" test (Dec 11, 2026, OFF). We pick Unders ~65-75% of the time while Overs hit 44-49% at DraftKings'
+# closing lines. Replayed projections at DK closes (2025 wk1-18 / 2026 wk1-7 / live wk8-13, 18,064 player-games):
+# scaling our mean up 5-25% made log loss WORSE for rec yds (0.6898 -> 0.6902-0.6929 / 0.6929 -> 0.6930+ / 0.6928
+# flat-worse), receptions and rush yds in all three periods; pass yds better only in 2026 (worse in 2025). The Under
+# lean is the right call at these lines (Week 13's 61% Overs was one week). No change.
+# Pass TDs live gap (same day): live projections and team points match the replay within ~0.2% (wk11-13), so no
+# live-only input is off; the replay shows the same Weeks 8-13 dip. A tighter-than-Poisson pass TD curve (actual
+# spread ~0.85x Poisson) was mixed: 0.6786 -> 0.6783 / 0.6493 -> 0.6485 / 0.6629 -> 0.6644. No change.
 
 
 def model_weight(stat: str) -> float:
