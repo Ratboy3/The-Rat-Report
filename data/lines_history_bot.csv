@@ -4430,3 +4430,8 @@ at,game_id,spread_line,total_line,home_moneyline,away_moneyline
 "Fri Dec 11, 11:22 PM CT",2026_14_LAC_LV,3.0,43.5,-170.0,144.0
 "Fri Dec 11, 11:22 PM CT",2026_14_NO_CAR,5.5,45.5,-246.0,204.0
 "Fri Dec 11, 11:22 PM CT",2026_14_NYG_SEA,9.5,39.5,-459.0,357.0
+"Sat Dec 12, 6:22 AM CT",2026_14_ATL_CLE,3.0,35.5,-172.0,145.0
+"Sat Dec 12, 6:22 AM CT",2026_14_CHI_MIA,-15.5,40.5,880.0,-1560.0
+"Sat Dec 12, 6:22 AM CT",2026_14_IND_PHI,3.0,42.5,-152.0,128.0
+"Sat Dec 12, 6:22 AM CT",2026_14_LAC_LV,3.0,43.5,-173.0,145.0
+"Sat Dec 12, 6:22 AM CT",2026_14_NYG_SEA,9.5,39.5,-460.0,357.0
