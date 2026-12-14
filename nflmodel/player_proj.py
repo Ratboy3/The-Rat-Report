@@ -471,6 +471,11 @@ def project(season: int, week: int, proj: pd.DataFrame, refresh: bool = False, g
 # 22.62 at half weight, 22.82 at full; worse for WRs and in 2026), receptions about even (1.646 -> 1.639, under 2
 # standard errors, worse in 2026). Exact routes from last season's participation data did no better than the
 # snap-share proxy, so the missing 2026 participation file isn't what's holding it back.
+# Retest at DraftKings closing lines (Dec 14, 2026; replay 2025 wk1-18 / 2026 wk1-7 / live wk8-13, full pricing
+# blend, log loss change x1e-4 with standard error). Targets per route ("routes", proxy): rec yds -0.7 (se 2.5) /
+# -1.1 (4.3) / -0.4 (4.4); receptions -3.1 (2.7) / +4.3 (4.5) / -4.5 (4.5). Snap-share trend ("role"): rec yds
+# -0.1 / +4.2 / +5.0; receptions -2.5 / +3.5 / +2.1; rush yds +1.5 (8.3) / -5.5 (11.2) / -16.0 (16.0). Every
+# change is inside one standard error, and the market already prices role shifts: both stay off.
 # Fifth round (Oct 23), touchdowns: fixed a bug where TDs per point counted points from games after the replayed
 # week (and postseason points live), which pushed every TD chance down (replay avg 19.7% vs 27.5% actual). Fixed:
 # Brier 0.1956 -> 0.1882 (both seasons better), avg 26.7% vs 27.5% actual. Live TDs per point 0.102 -> 0.106.
