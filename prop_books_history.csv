@@ -669786,3 +669786,593 @@ PIT @ JAX,Jaylen Warren,rush_yds,bovada,65.5,150,-200.0,"Mon Dec 14, 5:19 PM CT"
 PIT @ JAX,Mason Rudolph,rush_yds,bovada,4.5,-105,-125.0,"Mon Dec 14, 5:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 17:20
 PIT @ JAX,Rico Dowdle,rush_yds,bovada,38.5,185,-250.0,"Mon Dec 14, 5:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 17:20
 PIT @ JAX,Trevor Lawrence,rush_yds,bovada,14.5,-115,-115.0,"Mon Dec 14, 5:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 17:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,draftkings,0.5,115,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,draftkings,0.5,170,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,draftkings,0.5,195,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,draftkings,0.5,370,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,draftkings,0.5,380,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,draftkings,0.5,400,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,draftkings,0.5,475,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,draftkings,0.5,475,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jacksonville Jaguars D/ST,anytime_td,draftkings,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pittsburgh Steelers D/ST,anytime_td,draftkings,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,draftkings,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,draftkings,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,draftkings,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,draftkings,0.5,650,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,draftkings,0.5,650,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,draftkings,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,draftkings,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,draftkings,0.5,900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,draftkings,0.5,950,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,draftkings,0.5,1300,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,draftkings,0.5,1700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,draftkings,0.5,1700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,draftkings,0.5,2000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,draftkings,0.5,2200,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,draftkings,0.5,2500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,draftkings,0.5,3500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,draftkings,0.5,4500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,draftkings,0.5,4500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,draftkings,0.5,4500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,draftkings,0.5,5500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,draftkings,1.5,121,-155.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,draftkings,0.5,-199,154.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,draftkings,220.5,-113,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,draftkings,179.5,-112,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,draftkings,54.5,-111,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,draftkings,40.5,-113,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,draftkings,35.5,-112,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,draftkings,34.5,-113,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,draftkings,21.5,-108,-116.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,draftkings,19.5,-115,-109.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,draftkings,17.5,-110,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,draftkings,15.5,-112,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,draftkings,14.5,-111,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,draftkings,13.5,-112,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,draftkings,12.5,-113,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,draftkings,12.5,-110,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,draftkings,10.5,-111,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,draftkings,7.5,-117,-107.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,draftkings,6.5,-114,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,draftkings,4.5,-141,111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,draftkings,3.5,108,-138.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,draftkings,3.5,111,-142.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,draftkings,2.5,-172,134.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,draftkings,2.5,-114,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,draftkings,2.5,-104,-123.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,draftkings,2.5,106,-135.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,draftkings,1.5,-139,109.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,draftkings,1.5,-137,107.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,draftkings,1.5,103,-132.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,draftkings,1.5,110,-140.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,draftkings,1.5,120,-154.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,draftkings,1.5,124,-158.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,draftkings,1.5,180,-234.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,draftkings,0.5,-205,159.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,draftkings,56.5,-110,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,draftkings,50.5,-111,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,draftkings,28.5,-107,-117.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,draftkings,18.5,-113,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,draftkings,14.5,-107,-117.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,draftkings,4.5,-114,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,williamhill_us,0.5,100,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,williamhill_us,0.5,172,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,williamhill_us,0.5,195,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,williamhill_us,0.5,350,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,williamhill_us,0.5,350,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,williamhill_us,0.5,360,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,williamhill_us,0.5,450,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,williamhill_us,0.5,450,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,williamhill_us,0.5,450,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,williamhill_us,0.5,575,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,williamhill_us,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,williamhill_us,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,williamhill_us,0.5,625,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,williamhill_us,0.5,650,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,williamhill_us,0.5,675,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,williamhill_us,0.5,850,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,williamhill_us,0.5,900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,williamhill_us,0.5,1100,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,williamhill_us,0.5,1400,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,williamhill_us,0.5,1600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,williamhill_us,0.5,1900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,williamhill_us,0.5,1900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,williamhill_us,0.5,2500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,williamhill_us,0.5,2700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,williamhill_us,0.5,4000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,williamhill_us,0.5,4000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,williamhill_us,0.5,4500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,williamhill_us,0.5,4500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,williamhill_us,1.5,135,-170.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,williamhill_us,0.5,-170,130.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,williamhill_us,221.5,-114,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,williamhill_us,182.5,-118,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,williamhill_us,12.5,-113,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,williamhill_us,35.5,-115,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,williamhill_us,17.5,-120,-108.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,williamhill_us,19.5,-114,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,williamhill_us,6.5,-120,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,williamhill_us,5.5,-121,-108.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,williamhill_us,40.5,-127,-105.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,williamhill_us,8.5,-113,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,williamhill_us,34.5,-113,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,williamhill_us,15.5,-113,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,williamhill_us,13.5,-117,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,williamhill_us,55.5,-115,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,williamhill_us,21.5,-110,-118.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,williamhill_us,14.5,-108,-120.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,williamhill_us,11.5,-115,-114.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,williamhill_us,1.5,179,-240.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,williamhill_us,1.5,-127,-107.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,williamhill_us,1.5,116,-152.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,williamhill_us,4.5,-170,120.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,williamhill_us,2.5,-107,-125.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,williamhill_us,0.5,-200,150.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,williamhill_us,3.5,108,-141.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,williamhill_us,2.5,-162,123.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,williamhill_us,2.5,-128,100.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,williamhill_us,1.5,100,-135.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,williamhill_us,1.5,120,-155.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,williamhill_us,2.5,111,-145.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,williamhill_us,3.5,107,-139.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,williamhill_us,1.5,112,-155.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,williamhill_us,1.5,-135,102.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,williamhill_us,4.5,-120,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,williamhill_us,55.5,-110,-121.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,williamhill_us,49.5,-117,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,williamhill_us,28.5,-113,-118.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,williamhill_us,19.5,-120,-112.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,williamhill_us,13.5,-114,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,fanduel,0.5,115,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,fanduel,0.5,175,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,fanduel,0.5,200,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,fanduel,0.5,370,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,fanduel,0.5,370,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,fanduel,0.5,380,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,fanduel,0.5,450,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,fanduel,0.5,460,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,fanduel,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,fanduel,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,fanduel,0.5,650,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,fanduel,0.5,650,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pittsburgh Steelers Defense,anytime_td,fanduel,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,fanduel,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,fanduel,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,fanduel,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jacksonville Jaguars Defense,anytime_td,fanduel,0.5,800,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,fanduel,0.5,950,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,fanduel,0.5,1000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,fanduel,0.5,1100,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,fanduel,0.5,1400,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,fanduel,0.5,1700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,fanduel,0.5,2200,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,fanduel,0.5,2200,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,fanduel,0.5,2700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,fanduel,0.5,3000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,fanduel,0.5,5000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,fanduel,0.5,6000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,fanduel,0.5,6000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,fanduel,0.5,-198,150.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,fanduel,1.5,148,-196.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,fanduel,221.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,fanduel,184.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,fanduel,39.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,fanduel,55.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,fanduel,14.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,fanduel,12.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,fanduel,8.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,fanduel,20.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,fanduel,14.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,fanduel,15.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,fanduel,5.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,fanduel,19.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,fanduel,34.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,fanduel,11.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,fanduel,34.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,fanduel,6.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,fanduel,18.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,fanduel,3.5,100,-132.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,fanduel,1.5,-136,102.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,fanduel,1.5,106,-140.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,fanduel,1.5,116,-154.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,fanduel,1.5,-132,100.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,fanduel,2.5,-172,128.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,fanduel,4.5,-154,116.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,fanduel,1.5,118,-158.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,fanduel,2.5,-122,-108.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,fanduel,0.5,-188,140.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,fanduel,2.5,-102,-130.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,fanduel,1.5,182,-250.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,fanduel,3.5,102,-136.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,fanduel,2.5,114,-148.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,fanduel,1.5,108,-144.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,fanduel,28.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,fanduel,19.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,fanduel,54.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,fanduel,5.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,fanduel,48.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,fanduel,13.5,-113,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,betonlineag,0.5,3400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Kaden Wetjen,anytime_td,betonlineag,0.5,3400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,betonlineag,0.5,3400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,betonlineag,0.5,3400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,betonlineag,0.5,3400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Eli Heidenreich,anytime_td,betonlineag,0.5,2900,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,betonlineag,0.5,1100,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,CJ Williams,anytime_td,betonlineag,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,betonlineag,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,betonlineag,0.5,1700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,betonlineag,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,betonlineag,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,betonlineag,0.5,1700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,betonlineag,0.5,600,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,betonlineag,0.5,900,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,betonlineag,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,betonlineag,0.5,700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,betonlineag,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,betonlineag,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,betonlineag,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,betonlineag,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,betonlineag,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,betonlineag,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,betonlineag,0.5,800,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,betonlineag,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,betonlineag,0.5,190,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,betonlineag,0.5,600,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,betonlineag,0.5,110,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,betonlineag,0.5,170,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,betonlineag,0.5,500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,betonlineag,1.5,126,-164.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,betonlineag,0.5,-196,150.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,betonlineag,179.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,betonlineag,220.5,-115,-112.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,betonlineag,19.5,-119,-109.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,betonlineag,40.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,betonlineag,12.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,betonlineag,17.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,betonlineag,12.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,betonlineag,6.5,-119,-109.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,betonlineag,14.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,betonlineag,15.5,-116,-111.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,betonlineag,54.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,betonlineag,35.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,betonlineag,21.5,-110,-118.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,betonlineag,7.5,-118,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,betonlineag,34.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,betonlineag,8.5,-112,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,betonlineag,2.5,107,-139.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,betonlineag,1.5,105,-135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,betonlineag,2.5,-102,-127.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,betonlineag,3.5,106,-137.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,betonlineag,1.5,125,-164.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,betonlineag,2.5,-130,100.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,betonlineag,1.5,104,-135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,betonlineag,4.5,-152,116.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,betonlineag,3.5,128,-167.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,betonlineag,1.5,-123,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,betonlineag,1.5,120,-156.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,betonlineag,1.5,182,-244.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,betonlineag,0.5,-196,149.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,betonlineag,2.5,-169,130.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,betonlineag,4.5,-120,-108.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,betonlineag,54.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,betonlineag,49.5,-112,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,betonlineag,13.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,betonlineag,28.5,-110,-118.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,betonlineag,19.5,-114,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,betrivers,0.5,460,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,betrivers,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,betrivers,0.5,575,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,betrivers,0.5,1500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,betrivers,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,betrivers,0.5,600,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,betrivers,0.5,700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,betrivers,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,betrivers,0.5,180,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,betrivers,0.5,115,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,betrivers,0.5,295,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,betrivers,0.5,1200,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,betrivers,0.5,575,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,betrivers,0.5,500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,betrivers,0.5,750,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,betrivers,0.5,1300,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,betrivers,0.5,2500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,betrivers,0.5,750,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,betrivers,0.5,1800,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,betrivers,0.5,2000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,betrivers,0.5,4000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,betrivers,0.5,170,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,betrivers,0.5,475,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,betrivers,0.5,375,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,betrivers,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,betrivers,0.5,1000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,betrivers,0.5,1500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,betrivers,0.5,2800,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,betrivers,1.5,130,-175.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,betrivers,0.5,-210,155.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,betrivers,212.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,betrivers,174.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,betrivers,15.5,-112,-118.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,betrivers,18.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,betrivers,12.5,-120,-112.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,betrivers,6.5,-113,-118.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,betrivers,9.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,betrivers,33.5,-117,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,betrivers,12.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,betrivers,19.5,-117,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,betrivers,11.5,-112,-120.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,betrivers,43.5,-117,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,betrivers,14.5,-117,-114.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,betrivers,38.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,betrivers,19.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,betrivers,57.5,-114,-117.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,betrivers,3.5,133,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,betrivers,4.5,-157,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,betrivers,1.5,-108,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,betrivers,1.5,-150,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,betrivers,2.5,-110,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,betrivers,1.5,114,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,betrivers,1.5,123,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,betrivers,1.5,165,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,betrivers,2.5,112,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,betrivers,1.5,-148,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,betrivers,2.5,-103,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,betrivers,3.5,102,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,betrivers,3.5,114,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,betrivers,1.5,108,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,betrivers,18.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,betrivers,29.5,-118,-113.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,betrivers,48.5,-118,-113.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,betrivers,13.5,-114,-117.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,betrivers,56.5,-118,-113.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,betmgm,0.5,2500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,betmgm,0.5,600,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,betmgm,0.5,185,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,betmgm,0.5,4500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,betmgm,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,betmgm,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,betmgm,0.5,425,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jacksonville Jaguars D/ST,anytime_td,betmgm,0.5,475,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,betmgm,0.5,185,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pittsburgh Steelers D/ST,anytime_td,betmgm,0.5,550,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,betmgm,0.5,675,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,betmgm,0.5,550,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,betmgm,0.5,775,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,betmgm,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,betmgm,0.5,575,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,betmgm,0.5,1400,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,betmgm,0.5,850,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,betmgm,0.5,350,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,betmgm,0.5,1200,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,betmgm,0.5,1500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,betmgm,0.5,115,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,betmgm,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,betmgm,0.5,1700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,betmgm,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,betmgm,0.5,500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,betmgm,0.5,5500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,betmgm,0.5,5500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,betmgm,0.5,3000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,betmgm,1.5,135,-185.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,betmgm,0.5,-200,145.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,betmgm,177.5,-125,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,betmgm,222.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,betmgm,12.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,betmgm,20.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,betmgm,41.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,betmgm,33.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,betmgm,35.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,betmgm,21.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,betmgm,16.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,betmgm,12.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,betmgm,7.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,betmgm,16.5,-140,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,betmgm,56.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,betmgm,6.5,-118,-111.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,betmgm,7.5,-135,100.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,betmgm,16.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,betmgm,12.5,-125,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,betmgm,2.5,105,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,betmgm,1.5,120,-160.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,betmgm,3.5,105,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,betmgm,2.5,105,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,betmgm,2.5,-125,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,betmgm,1.5,105,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,betmgm,1.5,115,-155.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,betmgm,1.5,110,-150.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,betmgm,1.5,-140,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,betmgm,3.5,115,-155.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,betmgm,4.5,-155,115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,betmgm,3.5,130,-175.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,betmgm,0.5,-220,160.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,betmgm,1.5,-145,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,betmgm,55.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,betmgm,4.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,betmgm,49.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,betmgm,27.5,-120,-111.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,betmgm,13.5,-120,-111.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,fanatics,0.5,700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,fanatics,0.5,210,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,fanatics,0.5,3500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,fanatics,0.5,380,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,fanatics,0.5,2500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,fanatics,0.5,115,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,fanatics,0.5,700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,fanatics,0.5,800,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,fanatics,0.5,2200,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,fanatics,0.5,370,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jacksonville Jaguars D/ST,anytime_td,fanatics,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,fanatics,0.5,1500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,fanatics,0.5,6000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,fanatics,0.5,5000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,fanatics,0.5,370,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,fanatics,0.5,1000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,fanatics,0.5,500,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,fanatics,0.5,475,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,fanatics,0.5,175,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,fanatics,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,fanatics,0.5,6000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,fanatics,0.5,1700,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,fanatics,0.5,1200,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,fanatics,0.5,650,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,fanatics,0.5,4000,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pittsburgh Steelers D/ST,anytime_td,fanatics,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,fanatics,0.5,450,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,fanatics,0.5,600,,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,fanatics,1.5,130,-170.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,fanatics,180.5,-120,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,fanatics,40.5,-110,-120.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,fanatics,3.5,105,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,fanatics,5.5,100,-135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,espnbet,1.5,125,-160.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,espnbet,0.5,-190,140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,espnbet,224.5,-105,-125.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,espnbet,184.5,-110,-120.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,espnbet,54.5,-120,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,espnbet,34.5,-120,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,espnbet,39.5,-125,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,espnbet,33.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,espnbet,15.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,espnbet,14.5,110,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,espnbet,19.5,-120,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,espnbet,8.5,100,-130.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,espnbet,19.5,-135,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,espnbet,19.5,-105,-125.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,espnbet,14.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,espnbet,9.5,-110,-120.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,espnbet,12.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,espnbet,12.5,-135,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,espnbet,4.5,-150,115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,espnbet,3.5,110,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,espnbet,2.5,-180,135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,espnbet,3.5,105,-135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,espnbet,1.5,-135,105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,espnbet,1.5,120,-155.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,espnbet,2.5,-120,-110.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,espnbet,2.5,100,-130.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,espnbet,2.5,110,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,espnbet,1.5,110,-140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,espnbet,1.5,105,-135.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,espnbet,0.5,-190,140.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,espnbet,1.5,115,-150.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,espnbet,1.5,180,-250.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,espnbet,1.5,-125,-105.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,espnbet,49.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,espnbet,54.5,-110,-120.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,espnbet,29.5,-105,-125.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,espnbet,14.5,100,-130.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,espnbet,19.5,-115,-115.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,espnbet,5.5,-105,-125.0,"Mon Dec 14, 6:19 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,pinnacle,0.5,189,-235.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,pinnacle,0.5,329,-439.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,pinnacle,0.5,350,-473.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,pinnacle,0.5,357,-484.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,pinnacle,0.5,487,-715.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,pinnacle,0.5,509,-757.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,pinnacle,0.5,563,-870.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,pinnacle,0.5,447,-639.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,pinnacle,0.5,459,-662.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,pinnacle,0.5,869,-1698.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,pinnacle,0.5,665,-1104.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,pinnacle,0.5,527,-794.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,pinnacle,0.5,611,-975.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,pinnacle,0.5,-168,138.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,pinnacle,1.5,127,-154.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,pinnacle,221.5,103,-125.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,pinnacle,41.5,107,-129.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,pinnacle,12.5,-107,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,pinnacle,19.5,-115,-106.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,pinnacle,12.5,-110,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,pinnacle,20.5,-119,-102.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,pinnacle,6.5,-112,-108.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,pinnacle,33.5,-110,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,pinnacle,15.5,-110,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,pinnacle,54.5,-109,-111.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,pinnacle,34.5,-110,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,pinnacle,14.5,-110,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,pinnacle,8.5,104,-127.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,pinnacle,3.5,114,-138.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,pinnacle,1.5,108,-131.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,pinnacle,2.5,108,-131.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,pinnacle,1.5,116,-141.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,pinnacle,2.5,106,-128.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,pinnacle,1.5,104,-127.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,pinnacle,3.5,115,-139.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,pinnacle,1.5,134,-163.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,pinnacle,4.5,-144,119.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,pinnacle,3.5,139,-170.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,pinnacle,1.5,-120,-101.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,pinnacle,4.5,-115,-105.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,pinnacle,28.5,-112,-108.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,pinnacle,13.5,-107,-113.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,anytime_td,bovada,0.5,1700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,anytime_td,bovada,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,anytime_td,bovada,0.5,380,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,anytime_td,bovada,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,anytime_td,bovada,0.5,625,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,anytime_td,bovada,0.5,170,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pittsburgh Steelers Defense,anytime_td,bovada,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jacksonville Jaguars Defense,anytime_td,bovada,0.5,500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Austin Trammell,anytime_td,bovada,0.5,2500,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,anytime_td,bovada,0.5,900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,anytime_td,bovada,0.5,1300,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Riley Nowakowski,anytime_td,bovada,0.5,4000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Robert Tonyan,anytime_td,bovada,0.5,4000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Roman Wilson,anytime_td,bovada,0.5,1700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,anytime_td,bovada,0.5,115,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,anytime_td,bovada,0.5,460,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,anytime_td,bovada,0.5,460,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,anytime_td,bovada,0.5,370,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,anytime_td,bovada,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,anytime_td,bovada,0.5,900,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,anytime_td,bovada,0.5,195,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,anytime_td,bovada,0.5,400,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,anytime_td,bovada,0.5,700,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Quintin Morris,anytime_td,bovada,0.5,3300,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Tanner Koziol,anytime_td,bovada,0.5,2000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,anytime_td,bovada,0.5,600,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Lew Nichols,anytime_td,bovada,0.5,5000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Homer,anytime_td,bovada,0.5,4000,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Ameer Abdullah,anytime_td,bovada,0.5,625,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,LeQuint Allen Jr.,anytime_td,bovada,0.5,2200,,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_tds,bovada,0.5,-200,150.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_tds,bovada,1.5,120,-160.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,pass_yds,bovada,209.5,175,-240.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,pass_yds,bovada,250.5,175,-240.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rec_yds,bovada,13.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,rec_yds,bovada,44.5,150,-200.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,rec_yds,bovada,15.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,rec_yds,bovada,12.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,rec_yds,bovada,50.5,145,-190.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,rec_yds,bovada,19.5,-120,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,rec_yds,bovada,64.5,135,-180.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rec_yds,bovada,17.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,rec_yds,bovada,45.5,150,-200.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,rec_yds,bovada,7.5,-120,-110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,rec_yds,bovada,12.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,rec_yds,bovada,10.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,rec_yds,bovada,21.5,-110,-120.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rec_yds,bovada,6.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,rec_yds,bovada,14.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,receptions,bovada,1.5,-145,110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brenton Strange,receptions,bovada,3.5,110,-145.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Brian Thomas Jr,receptions,bovada,1.5,105,-135.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Darnell Washington,receptions,bovada,1.5,120,-160.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,DK Metcalf,receptions,bovada,3.5,110,-145.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Germie Bernard,receptions,bovada,2.5,105,-135.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jakobi Meyers,receptions,bovada,4.5,-145,110.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,receptions,bovada,2.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Josh Cameron,receptions,bovada,2.5,-170,130.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Max Hurleman,receptions,bovada,0.5,-210,155.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Michael Pittman Jr.,receptions,bovada,1.5,120,-160.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Nate Boerkircher,receptions,bovada,1.5,180,-245.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Pat Freiermuth,receptions,bovada,2.5,-105,-125.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,receptions,bovada,1.5,110,-145.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Travis Hunter,receptions,bovada,1.5,-135,105.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Bhayshul Tuten,rush_yds,bovada,60.5,150,-200.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,J.K. Dobbins,rush_yds,bovada,18.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Jaylen Warren,rush_yds,bovada,66.5,150,-200.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Mason Rudolph,rush_yds,bovada,4.5,-115,-115.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Rico Dowdle,rush_yds,bovada,38.5,185,-250.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
+PIT @ JAX,Trevor Lawrence,rush_yds,bovada,14.5,-110,-120.0,"Mon Dec 14, 6:20 PM CT",2026-12-15T01:15:00Z,2026-12-14 18:20
