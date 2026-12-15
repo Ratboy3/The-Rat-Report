@@ -22,6 +22,17 @@ KEY_NUMBER_SMOOTHING = 2.5     # kernel width used to find key numbers (3, 7, 10
 # --- betting ---
 DEFAULT_ODDS = -110
 MIN_EV = 0.03                  # flag bets with at least +3% expected value
+# Record shown first on the site: bets from this (season, week) on, when today's rules began (48-hour prop rule from
+# Nov 24, 2026, then the TD/moneyline/FanDuel rules). The full log is kept and shown below it, labeled (Alex, Dec 15, 2026).
+# Game-bet volume test (Dec 15, 2026, OFF): walk-forward at closing lines, spread ROI for 2-2.5% / 2.5-3% edges 2012-18
+# -0.9% / -8.0%, 2019-24 -17.8% / -9.5%, 2025 -22.8% / +22.2% (5 / 8), 2026 -12.8% / +18.5% (8 / 5); moneylines mixed.
+# Live 2026 game picks at 2-3% beat the close ~55% (CLV ~+0.5%). Lowering the bar adds losing bets: MIN_EV stays 3%.
+RECORD_SINCE = (2026, 12)
+# Same-game caps (Dec 15, 2026, OFF): live 2026 props, same game + same side pair correlation +0.06 (ev 3%+: +0.07);
+# capping at 2 per game-side improved live ROI (3rd+ picks 181, -26.3u, CLV +4.5%) but at DK closing lines 3rd+ picks did
+# as well as the 1st (excess win rate vs DK fair, gap 3%+: 2025 +5.6 pts, 2026 wk1-7 +3.1, live wk8-13 +6.8). Live was luck.
+# WR-only in-season receiving scale (Dec 15, 2026, OFF): 2026 WR rec yds actual/projection 1.083 (2025 0.998), but a
+# walk-forward scale (N0 300-3000) at DK closing lines changed log loss by -1 to +2 x1e-4, inside noise; DK prices it.
 # Edges above this are leans, not bets, for player props and moneylines (Nov 3, 2026): a huge edge usually means
 # the model is missing news (a role change, a returning teammate), not that the market is that wrong. Real closing
 # lines (DraftKings + FanDuel, current model): prop bets 2025 -7.2% ROI (155) / 2026 +38.2% (139) -> capped

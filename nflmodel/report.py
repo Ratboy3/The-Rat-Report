@@ -446,7 +446,7 @@ def _record_tables(log) -> str:
             '<th class="n hide-sm">Avg CLV</th></tr></thead>')
     by_mkt = "".join(row(k, x) for k, x in sorted(b.groupby("what"), key=lambda t: (t[0].startswith("Prop"), t[0])))
     by_wk = "".join(row(f"{int(se)} Week {int(wk)}", x) for (se, wk), x in sorted(b.groupby(["season", "week"]), reverse=True))
-    total = row("All bets", b)
+    total = row("Current rules (since Week 12)", b[_current_rules(b)]) + row("All bets, full season", b)
     return f"""<h3>Track record by market</h3>
     <p class="note">Bets only (leans are separate). Units (1u) = 1 unit on every bet; Units (size) = the suggested size shown on Best bets.
     Beat close = share of bets whose price beat the closing line, the most reliable early sign of a real edge (sharp bettors
@@ -1738,6 +1738,15 @@ def _now_section(upcoming, props, log, dk_used, now, sm=None, wctx=None) -> str:
     {moved_html}"""
 
 
+def _current_rules(lg) -> pd.Series:
+    """Bets under today's rules: Week 12, 2026 on (the 48-hour prop rule began Nov 24, 2026). The full log stays; the page
+    leads with this record and shows the full season below it, labeled (Alex, Dec 15, 2026)."""
+    from . import config as C_
+    s0, w0 = getattr(C_, "RECORD_SINCE", (2026, 12))
+    se, wk = pd.to_numeric(lg.season, errors="coerce"), pd.to_numeric(lg.week, errors="coerce")
+    return (se > s0) | ((se == s0) & (wk >= w0))
+
+
 def _results_section(log) -> str:
     """Live results by week, market and book, plus cumulative units over time."""
     if log is None or not len(log):
@@ -1778,15 +1787,23 @@ def _results_section(log) -> str:
         return f"""<div class="tablebox"><table><thead><tr><th>{label}</th><th class="n">W-L</th><th class="n">Units</th>
         <th class="n hide-sm">ROI</th><th class="n">Avg CLV</th><th class="n hide-sm">Beat close</th></tr></thead><tbody>{trs}</tbody></table></div>"""
 
-    blocks = []
-    for tier, title in (("bet", "Bets"), ("lean", "Leans")):
-        s, c = st[st.tier == tier], closed[closed.tier == tier]
+    st["now"] = _current_rules(st).values
+    closed = closed.assign(now=_current_rules(closed).values)
+
+    def block(s, c, title):
         s = s.assign(wk="Week " + s.week.astype(int).astype(str))
         c = c.assign(wk="Week " + c.week.astype(int).astype(str))
         wk = sorted(agg(s, c, "wk"), key=lambda r: -int(r["k"].split()[-1]))
-        blocks.append(f"""<div><h3>{title} by week</h3>{table(wk, 'Week')}
+        return (f"""<div><h3>{title} by week</h3>{table(wk, 'Week')}
         <h3>{title} by market</h3>{table(agg(s, c, 'kind'), 'Market')}
         <h3>{title} by book</h3>{table(agg(s, c, 'book'), 'Book')}</div>""")
+
+    sb, cb = st[st.tier == "bet"], closed[closed.tier == "bet"]
+    sl, cl_ = st[st.tier == "lean"], closed[closed.tier == "lean"]
+    blocks = [block(sb[sb.now], cb[cb.now], "Bets, current rules,")]
+    folded = (f"""<details class="more"><summary>Full season: every bet since Week 7, including the weeks before today's rules</summary>
+    <div class="best">{block(sb, cb, "All bets")}</div></details>
+    <details class="more"><summary>Leans (tracked, not bets)</summary><div class="best">{block(sl, cl_, "Leans")}</div></details>""")
 
     # cumulative units, bets and leans, in kickoff order
     chart = ""
@@ -1795,11 +1812,12 @@ def _results_section(log) -> str:
         series = {}
         st = st.sort_values(["_ko", "logged_at"]).reset_index(drop=True)
         st["_ord"] = np.arange(1, len(st) + 1)          # one shared order (kickoff, then when logged) for both lines
-        for tier in ("bet", "lean"):
-            s = st[st.tier == tier]
+        bt = st[st.tier == "bet"].copy()
+        bt["_ord"] = np.arange(1, len(bt) + 1)
+        for tier, s in (("bet", bt[bt.now]), ("lean", bt)):     # css: cu-bet = current rules, cu-lean = full season
             if len(s):
                 ords = s._ord.to_numpy(float)
-                series[tier] = (np.concatenate([[0.0], ords]), np.concatenate([[0.0], s.pnl.cumsum().to_numpy()]))
+                series[tier] = (np.concatenate([[ords[0] - 1], ords]), np.concatenate([[0.0], s.pnl.cumsum().to_numpy()]))
         if series:
             W, H, P = 520, 230, 38
             t_max = max(v[0].max() for v in series.values()) or 1.0
@@ -1816,17 +1834,17 @@ def _results_section(log) -> str:
             first = st._ko.min().tz_convert("America/Chicago").strftime("%b %-d")
             last = st._ko.max().tz_convert("America/Chicago").strftime("%b %-d")
             chart = f"""<h3>Units over time</h3>
-    <figure class="chart"><svg viewBox="0 0 {W + 50} {H}" role="img" aria-label="Cumulative units won, bets and leans, in kickoff order">
+    <figure class="chart"><svg viewBox="0 0 {W + 50} {H}" role="img" aria-label="Cumulative units won on bets: current rules and full season, in kickoff order">
       <line class="zero" x1="{P}" x2="{W - P}" y1="{y(0):.1f}" y2="{y(0):.1f}"/>
       <text class="ax" x="{P - 6}" y="{y(hi) + 4:.1f}" text-anchor="end">{hi:+.0f}</text>
       <text class="ax" x="{P - 6}" y="{y(lo) + 4:.1f}" text-anchor="end">{lo:+.0f}</text>
       <text class="ax" x="{P - 6}" y="{y(0) + 4:.1f}" text-anchor="end">0</text>
       {''.join(lines)}
       <text class="ax" x="{P}" y="{H - 6}">first</text><text class="ax" x="{W - P}" y="{H - 6}" text-anchor="end">latest</text>
-    </svg><figcaption><span class="key key-bet"></span>Bets <span class="key key-lean"></span>Leans · one unit staked per bet, in kickoff order ({first} to {last})</figcaption></figure>"""
+    </svg><figcaption><span class="key key-bet"></span>Bets, current rules (since Week 12) <span class="key key-lean"></span>All bets, full season · one unit per bet, in kickoff order ({first} to {last})</figcaption></figure>"""
 
-    tot = {t: st[st.tier == t] for t in ("bet", "lean")}
-    cl = {t: closed[closed.tier == t] for t in ("bet", "lean")}
+    tot = {"now": sb[sb.now], "bet": sb, "lean": sl}
+    cl = {"now": cb[cb.now], "bet": cb, "lean": cl_}
     def tile(t, lab):
         s, c = tot[t], cl[t]
         w, l_ = int((s.result == "win").sum()), int((s.result == "loss").sum())
@@ -1834,12 +1852,15 @@ def _results_section(log) -> str:
         return (f'<div><span>{lab}</span><b>{w}-{l_}</b><em>{s.pnl.sum():+.1f} units · beat the close '
                 f'<i class="{_beat_cls(c)}">{bc}</i> · {len(c)} closed</em></div>')
     return f"""<section id="results"><h2>Results</h2>
-    <p class="lede">Every flagged bet and every lean since tracking began (Week 7, 2026), graded at the price it was posted.
+    <p class="lede">The headline record is every bet under today's rules, from Week 12 (Nov 24, 2026), when props became bets
+    only 2+ days before kickoff; the touchdown, moneyline and FanDuel rules followed. Every bet since tracking began (Week 7) is still
+    here, under Full season, and leans are tracked on their own, never mixed into the bet record. Each is graded at the price it was posted.
     CLV compares that price with the closing line: over hundreds of bets it's the most reliable sign of a real edge, well before win-loss settles down.
     Bets placed at FanDuel are measured against DraftKings' closing line, so their CLV includes the better price.</p>
-    <div class="leanstrip">{tile('bet', 'Bets')}{tile('lean', 'Leans')}</div>
+    <div class="leanstrip">{tile('now', 'Bets: current rules (since Week 12)')}{tile('bet', 'Bets: full season')}{tile('lean', 'Leans (not bets)')}</div>
     {chart}
-    <div class="best">{''.join(blocks)}</div></section>"""
+    <div class="best">{''.join(blocks)}</div>
+    {folded}</section>"""
 
 
 UI_JS = """
