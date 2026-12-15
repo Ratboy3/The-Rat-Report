@@ -193,5 +193,13 @@ check("the report applies the QB hold", "qb.hold_doubt(g, opts, qb_status)" in o
 # 16. same-line FanDuel price bets need an edge at DraftKings too (Dec 2, 2026)
 check("same-line FanDuel price bets need a DraftKings edge", "dk_side < FD_SAME_LINE_MIN_DK_EV" in open(Path(__file__).resolve().parent.parent / "nflmodel" / "props.py").read())
 
+# 17. anytime TDs are leans only (Dec 15, 2026: TD bets beat the close 38.5% in Weeks 11-14, expected -10% at the close)
+check("anytime TDs are leans only", "anytime_td" in _P.LEAN_ONLY_STATS)
+props6 = pd.DataFrame([dict(game="ARI @ SEA", team="SEA", player="Kenneth Walker III", stat="anytime_td", line=0.5, best_side="Over",
+                            over_odds=150, under_odds=float("nan"), source="DraftKings (The Odds API)",
+                            as_of="Wed Nov 4, 9:11 AM CT", book="DraftKings", dk_line=0.5, model_prob=0.5, flag=True)])
+H.integrity(2026, 9, [dict(g=G(), opts=[])], props6, {}, prop_books=str(tmp), bets_log="/nonexistent")
+check("a flagged anytime-TD prop is held by the integrity check", not bool(props6.loc[0, "flag"]))
+
 print(f"{len(FAILS)} failed" if FAILS else "all passed")
 sys.exit(1 if FAILS else 0)

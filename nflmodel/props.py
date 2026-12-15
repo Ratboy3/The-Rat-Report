@@ -264,7 +264,15 @@ BET_BOOKS = {"draftkings": "DraftKings", "fanduel": "FanDuel"}
 # sharp-book filters, 3-15% edge): receptions bets 2025 -15.0% ROI (103), 2026 wk1-7 +20.1% (30), wk8-9 -16.4% (16);
 # -12.1u on 149. Every receptions bet at the close was a FanDuel price (none clear 3% at DraftKings' own line).
 # Live record: Week 8 6-17 (-10.5u), Week 9 20-21 (+1.9u). Turn back on only if leans beat the close on 100+.
-LEAN_ONLY_STATS = {"pass_yds", "receptions"}
+# Anytime TDs (Dec 15, 2026, Week 14 review): leans only. Watch rule set Dec 2 (Round 29): all anytime TDs to leans if
+# TD bets stay under 45% beat-the-close through Week 14. TD bets since the Nov 17 longshot rule (Weeks 11-14): 26 bets,
+# beat the close 38.5%, average CLV -2.3%, expected ROI at the closing price (x0.92 margin) -10.3%; units +3.9u (SD ~11u,
+# luck). Held-out Weeks 13-14 (after the watch was set): 16 bets, beat close 37.5%, expected -11.8% at close. Weeks 7-10:
+# 109 bets, beat close 32%, expected -4.9%. TD leans at +600 or shorter, logged 2+ days out, Weeks 12-14: 71, expected
+# -8.3% at close. TD prices move against us between the 2+-day bet window and kickoff; at the prices we can bet, the
+# 20/80 blend has no edge. Still priced, shown and tracked as leans (TD tab, game cards, Best TD value line). Bring back
+# only if TD leans logged 2+ days out beat the close on 100+ (reviews: check td tables + bets_log).
+LEAN_ONLY_STATS = {"pass_yds", "receptions", "anytime_td"}
 # FanDuel line-shop props (FanDuel's line differs from DraftKings'): a bet only if the same side is also worth at
 # least this much at DraftKings' own line and price; otherwise a lean (Nov 3, 2026). Tested on real closing lines
 # (DraftKings + FanDuel, 2025 wk1-6 and 2026 wk1-7, current model): line-shop bets 2025 -7.4% ROI (212) / 2026

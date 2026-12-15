@@ -77,6 +77,14 @@ UNIT_LONGSHOT_WIN = 1.5
 # deviation, actual -23.3u; they add little expected profit and most of the swings. Half size keeps the small edge and
 # halves the swings: 0.5u at +150 or shorter, otherwise sized so a win pays ~0.75u.
 UNIT_TD_FACTOR = 0.5
+# Edge-scaled sizing retested Dec 15, 2026 (review flag: 8%+ edges +10.5% ROI vs 3-5% -11.1%, bets + leans). Split by
+# type and half-season, ROI 3-5% / 5-8% / 8%+: other props wk7-10 0.0% / +8.1% / +3.9%, wk11-14 -4.3% / -13.5% / -32.1%;
+# game bets wk11-14 -21% / -56% / +84% (9); TDs wk11-14 -32% / -11% / +103% (37, longshot leans). The 8%+ lead is all TD
+# longshot leans hitting in Weeks 11-14; for other props bigger edges did worse. Flat stays.
+# Underdog moneyline cut rule (25+ graded) reached Dec 15, 2026: dog ML bets 6-25 (-11.5u) but at DK's closing no-vig
+# they were expected to win 9.0 (+1.7u), a 16% chance of 6 or fewer by luck; average CLV +9.5%, beat the close 77%.
+# Leans-only for +100 to +299 dogs, walk-forward at closing lines (3-15% edge): 2025 +3.7u (15), 2026 wk1-7 +4.4u (5),
+# live wk8-14 -1.5u (4) would be given up. Not cut; watched.
 
 # --- props ---
 PROP_CV = {"pass_yds": 0.33, "rush_yds": 0.78, "rec_yds": 0.79}   # sd / mean of projection misses, measured by props-backtest 2025-26
