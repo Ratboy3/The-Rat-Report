@@ -3,10 +3,8 @@
 # Lines: DraftKings only, and only when two sources published in the last 12 hours agree (check article dates;
 # many odds pages show days-old DraftKings numbers). spread_line > 0 means the HOME team is favored.
 game_id,home_qb_name,home_qb_change,away_qb_name,away_qb_change,spread_line,home_spread_odds,away_spread_odds,total_line,over_odds,under_odds,home_moneyline,away_moneyline
-2026_14_ATL_CLE,Shedeur Sanders,1,Andy Dalton,1,,,,,,,,
-2026_14_MIN_NE,Tommy DeVito,1,Kirk Cousins,1,,,,,,,,
-2026_14_NO_CAR,,,Spencer Rattler,1,,,,,,,,
-2026_14_CHI_MIA,Kyle McCord,1,,,,,,,,,,
-2026_14_NYG_SEA,,,J.J. McCarthy,1,,,,,,,,
-2026_14_LAC_LV,,,Justin Herbert,0,,,,,,,,
-2026_14_LA_SF,Brock Purdy,0,,,,,,,,,,
+2026_15_NE_KC,,,Tommy DeVito,1,,,,,,,,
+2026_15_ATL_WAS,,,Andy Dalton,1,,,,,,,,
+2026_15_NO_TB,,,Spencer Rattler,1,,,,,,,,
+2026_15_MIA_GB,,,Kyle McCord,1,,,,,,,,
+2026_15_CLE_NYG,J.J. McCarthy,1,Shedeur Sanders,1,,,,,,,,
